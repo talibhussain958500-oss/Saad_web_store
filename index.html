@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Saad Web Store — browse website designs and request a website for your business or project.">
+<meta name="theme-color" content="#07111f">
+<title>Saad Web Store</title>
+<style>
+:root{--bg:#07111f;--panel:#101e32;--panel2:#152842;--text:#f4f7ff;--muted:#aebbd0;--blue:#568cff;--cyan:#42e0cf;--line:#263b59;--gold:#ffc86b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Nastaliq Urdu",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#07111fee;border-bottom:1px solid var(--line);backdrop-filter:blur(14px);transition:transform .25s ease;will-change:transform}header.header-hidden{transform:translateY(-110%)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;direction:ltr}.brand{font-size:1.25rem;font-weight:900;letter-spacing:.3px;white-space:nowrap}.brand span{color:var(--cyan)}
+.navright{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.links{display:flex;gap:17px;flex-wrap:wrap;direction:rtl}.links a{color:var(--muted);font-size:.92rem}.links a:hover{color:white}
+.lang-switch{display:flex;gap:5px;background:#14243a;border:1px solid var(--line);padding:4px;border-radius:12px;direction:ltr}.lang-switch button{border:0;background:transparent;color:var(--muted);padding:7px 11px;border-radius:8px;cursor:pointer;font-weight:700}.lang-switch button.active{background:var(--blue);color:#fff}
+.hero{position:relative;overflow:hidden;padding:82px 0 68px;background:radial-gradient(ellipse at 15% 15%,#1d4778 0,transparent 40%),radial-gradient(ellipse at 90% 70%,#124c55 0,transparent 35%),linear-gradient(135deg,#091629,#0c1b30 55%,#101d35)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff12;border-radius:50%;width:360px;height:360px;pointer-events:none}.hero:before{top:-210px;right:-100px}.hero:after{bottom:-270px;left:-120px;width:500px;height:500px}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:36px}
+.tag{display:inline-flex;align-items:center;gap:8px;border:1px solid #4a719d;background:#173454a8;color:#d7e8ff;padding:6px 14px;border-radius:30px;font-size:.86rem}
+h1{font-size:clamp(2.3rem,5vw,4.4rem);line-height:1.15;margin:19px 0 14px;letter-spacing:-1px}.gradient{background:linear-gradient(90deg,var(--cyan),#8fb4ff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;color:#c1cee1;font-size:1.08rem;margin:0 0 25px}.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 19px;border-radius:11px;background:linear-gradient(135deg,#568cff,#3970df);color:#fff;font-weight:800;border:1px solid transparent;cursor:pointer;font:inherit}.btn.alt{background:#ffffff0b;border-color:#58759b;color:#eaf2ff}.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.hero-art{min-height:330px;display:grid;place-items:center;position:relative}.orbit{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;border:1px solid #7ed8e04a;display:grid;place-items:center;background:radial-gradient(circle,#1c4564 0,#102943 54%,#0d1b2d 70%);box-shadow:0 0 80px #3ad6cf20,inset 0 0 45px #3c9cff20;position:relative}.orbit:before,.orbit:after{content:"";position:absolute;inset:20px;border:1px dashed #80d8d655;border-radius:50%}.orbit:after{inset:45px;border-style:solid;border-color:#ffffff20}.laptop{width:190px;height:135px;border:7px solid #b8d8ec;border-bottom-width:12px;border-radius:13px;background:linear-gradient(145deg,#142b49,#1d5670);display:grid;place-items:center;box-shadow:0 20px 35px #0007;transform:rotate(-7deg)}.laptop span{font-size:3.6rem}.float{position:absolute;background:#132c47;border:1px solid #4e779b;border-radius:13px;padding:10px 13px;box-shadow:0 12px 25px #0005;font-weight:700}.float.one{top:35px;right:0}.float.two{bottom:35px;left:0}.float.three{top:48%;right:-18px;color:var(--gold)}
+.stats{margin-top:-1px;background:#0b192a;border-bottom:1px solid var(--line)}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:20px 0}.stat{text-align:center}.stat strong{display:block;font-size:1.45rem;color:var(--cyan)}.stat span{color:var(--muted);font-size:.9rem}
+section{padding:65px 0}.section-head{text-align:center;margin-bottom:27px}.section-head h2{font-size:2rem;margin:0 0 6px}.section-head p{color:var(--muted);margin:0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:26px}.feature{background:linear-gradient(145deg,#142740,#0e1b2d);border:1px solid var(--line);padding:20px;border-radius:16px}.feature .ico{font-size:1.8rem}.feature h3{margin:7px 0 3px}.feature p{margin:0;color:var(--muted);font-size:.93rem}
+.tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px 0 27px}input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:12px 14px;border-radius:10px;font:inherit;min-width:190px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#5279ad;box-shadow:0 15px 30px #0003}.preview{height:145px;display:grid;place-items:center;font-size:3rem;background:radial-gradient(circle at 30% 20%,#316e87,#18375e 65%,#15213b)}.card-body{padding:17px;display:flex;flex-direction:column;flex:1}.card h3{margin:0 0 5px}.card p{color:var(--muted);margin:0 0 14px;font-size:.94rem}.card .actions{margin-top:auto}.small{font-size:.88rem;padding:8px 12px}.adbox{border:1px dashed #54708f;background:#101b2d;color:var(--muted);text-align:center;padding:23px;border-radius:12px;margin:28px auto;max-width:900px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:linear-gradient(145deg,#142740,#0e1b2d);border:1px solid var(--line);padding:23px;border-radius:16px}.panel h3{margin-top:0}.panel p,.panel li{color:var(--muted)}form{display:grid;gap:10px}form input,form textarea,form select{width:100%;min-width:0}textarea{min-height:110px;resize:vertical;background:var(--panel);color:var(--text);border:1px solid var(--line);padding:12px;border-radius:10px;font:inherit}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);text-align:center;background:#081321}.note{font-size:.86rem;color:var(--muted)}.hidden{display:none!important}
+.admin-launch{margin:12px auto 0;display:inline-flex}.admin-modal{position:fixed;inset:0;background:#020813dd;z-index:100;display:none;align-items:flex-start;justify-content:center;padding:18px;overflow:auto}.admin-modal.open{display:flex}.admin-box{width:min(900px,100%);margin:25px auto;background:#101e32;border:1px solid #365477;border-radius:18px;padding:20px;box-shadow:0 20px 70px #0009}.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.admin-grid input,.admin-grid select,.admin-grid textarea{width:100%;min-width:0}.admin-list{display:grid;gap:8px;margin-top:16px}.admin-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px;background:#172943;border:1px solid #304966;border-radius:10px}.admin-item span{overflow-wrap:anywhere}.admin-actions{display:flex;gap:7px;flex-wrap:wrap}.admin-note{background:#302b1c;border:1px solid #75603a;padding:12px;border-radius:10px;color:#f5dca8;margin:12px 0}@media(max-width:600px){.admin-grid{grid-template-columns:1fr}.admin-item{align-items:flex-start;flex-direction:column}}
+body[dir="ltr"] .links{direction:ltr}body[dir="ltr"] .navright{direction:ltr}body[dir="ltr"] .hero-copy{text-align:left}body[dir="rtl"] .hero-copy{text-align:right}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}.navright{width:100%;justify-content:space-between}.links{gap:11px}.hero-inner{grid-template-columns:1fr;text-align:center}.hero-copy{text-align:center!important}.hero p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-art{min-height:270px}.orbit{width:260px}.feature-grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body dir="rtl">
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">SAAD <span>WEB STORE</span></a>
+<div class="navright">
+<div class="links">
+<a href="#home" data-ur="ہوم" data-en="Home">ہوم</a><a href="#demos" data-ur="ڈیمو ویب سائٹس" data-en="Demo Websites">ڈیمو ویب سائٹس</a><a href="#sell" data-ur="ویب سائٹ بنوائیں" data-en="Get a Website">ویب سائٹ بنوائیں</a><a href="#about" data-ur="ہمارے بارے میں" data-en="About">ہمارے بارے میں</a><a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
+</div>
+<div class="lang-switch" aria-label="Choose language"><button type="button" id="urduBtn" class="active">اردو</button><button type="button" id="englishBtn">English</button></div>
+</div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-inner">
+<div class="hero-copy">
+<span class="tag" data-ur="✦ آپ کی آن لائن ویب سائٹ شاپ" data-en="✦ Your Online Website Store">✦ آپ کی آن لائن ویب سائٹ شاپ</span>
+<h1><span data-ur="آپ کے آئیڈیا کو دیں" data-en="Turn Your Ideas Into">آپ کے آئیڈیا کو دیں</span><br><span class="gradient" data-ur="ایک خوبصورت ویب سائٹ" data-en="Beautiful Websites">ایک خوبصورت ویب سائٹ</span></h1>
+<p data-ur="اپنی پسند کی ڈیمو ویب سائٹ دیکھیں، اپنے کاروبار یا پروجیکٹ کے لیے ویب سائٹ منتخب کریں، اور اسے بنوانے کے لیے ہم سے رابطہ کریں۔" data-en="Explore demo websites, choose a design for your business or project, and contact us to request your own website.">اپنی پسند کی ڈیمو ویب سائٹ دیکھیں، اپنے کاروبار یا پروجیکٹ کے لیے ویب سائٹ منتخب کریں، اور اسے بنوانے کے لیے ہم سے رابطہ کریں۔</p>
+<div class="actions"><a class="btn" href="#demos" data-ur="ڈیمو دیکھیں　→" data-en="Explore Demos　→">ڈیمو دیکھیں　→</a><a class="btn alt" href="#contact" data-ur="رابطہ کریں" data-en="Contact Us">رابطہ کریں</a></div>
+</div>
+<div class="hero-art" aria-hidden="true"><div class="orbit"><div class="laptop"><span>🌐</span></div><div class="float one">✨ Web Design</div><div class="float two">💻 Online Store</div><div class="float three">✦</div></div></div>
+</div></section>
+<div class="stats"><div class="wrap stats-grid"><div class="stat"><strong>06+</strong><span data-ur="ڈیمو ڈیزائن" data-en="Demo Designs">ڈیمو ڈیزائن</span></div><div class="stat"><strong>24/7</strong><span data-ur="آن لائن رسائی" data-en="Online Access">آن لائن رسائی</span></div><div class="stat"><strong>1</strong><span data-ur="آسان رابطہ" data-en="Easy Contact">آسان رابطہ</span></div></div></div>
+
+<section id="about"><div class="wrap"><div class="section-head"><h2 data-ur="Saad Web Store کیوں؟" data-en="Why Saad Web Store?">Saad Web Store کیوں؟</h2><p data-ur="آپ کے آن لائن سفر کے لیے سادہ اور آسان آغاز۔" data-en="A simple and easy starting point for your online journey.">آپ کے آن لائن سفر کے لیے سادہ اور آسان آغاز۔</p></div>
+<div class="feature-grid">
+<div class="feature"><div class="ico">🎨</div><h3 data-ur="خوبصورت ڈیزائن" data-en="Beautiful Designs">خوبصورت ڈیزائن</h3><p data-ur="مختلف انداز کی ویب سائٹس کے نمونے دیکھیں۔" data-en="Browse sample websites in different styles.">مختلف انداز کی ویب سائٹس کے نمونے دیکھیں۔</p></div>
+<div class="feature"><div class="ico">📱</div><h3 data-ur="موبائل فرینڈلی" data-en="Mobile Friendly">موبائل فرینڈلی</h3><p data-ur="ویب سائٹ موبائل اور کمپیوٹر دونوں پر دیکھنے کے لیے بنائی گئی ہے۔" data-en="The website is designed to work on phones and computers.">ویب سائٹ موبائل اور کمپیوٹر دونوں پر دیکھنے کے لیے بنائی گئی ہے۔</p></div>
+<div class="feature"><div class="ico">🤝</div><h3 data-ur="آسان رابطہ" data-en="Easy Contact">آسان رابطہ</h3><p data-ur="اپنی ضرورت بتائیں اور ویب سائٹ کے بارے میں بات کریں۔" data-en="Tell us what you need and discuss your website project.">اپنی ضرورت بتائیں اور ویب سائٹ کے بارے میں بات کریں۔</p></div>
+</div></div></section>
+
+<section id="demos"><div class="wrap">
+<div class="section-head"><h2 data-ur="ہماری ڈیمو ویب سائٹس" data-en="Explore Our Demo Websites">ہماری ڈیمو ویب سائٹس</h2><p data-ur="نمونہ منتخب کریں اور اپنی پسند کی ویب سائٹ کے لیے رابطہ کریں۔" data-en="Choose a sample and contact us about the website you want.">نمونہ منتخب کریں اور اپنی پسند کی ویب سائٹ کے لیے رابطہ کریں۔</p></div>
+<div class="tools"><input id="search" type="search" data-ph-ur="ویب سائٹ تلاش کریں..." data-ph-en="Search websites..." placeholder="ویب سائٹ تلاش کریں..." aria-label="Search websites"><select id="category" aria-label="Category"><option value="all" data-ur="تمام اقسام" data-en="All Categories">تمام اقسام</option><option value="business">Business</option><option value="shop">Online Shop</option><option value="portfolio">Portfolio</option><option value="blog">Blog</option><option value="education">Education</option></select></div>
+<div class="grid" id="demoGrid">
+<article class="card" data-category="business" data-name="business company کاروبار"><div class="preview">🏢</div><div class="card-body"><h3 data-ur="بزنس ویب سائٹ" data-en="Business Website">بزنس ویب سائٹ</h3><p data-ur="کمپنی، دکان یا سروس کے تعارف کے لیے۔" data-en="For introducing a company, shop, or service.">کمپنی، دکان یا سروس کے تعارف کے لیے۔</p><div class="actions"><a class="btn small order-link" href="#contact" data-order="Business Website" data-ur="آرڈر کریں" data-en="Request">آرڈر کریں</a><button class="btn alt small preview-btn" data-title="Business Website" data-desc-ur="کمپنی کا تعارف، خدمات اور رابطے کی معلومات۔" data-desc-en="Company introduction, services, and contact information." data-ur="پری ویو" data-en="Preview">پری ویو</button></div></div></article>
+<article class="card" data-category="shop" data-name="online shop store shopping"><div class="preview">🛍️</div><div class="card-body"><h3 data-ur="آن لائن شاپ" data-en="Online Shop">آن لائن شاپ</h3><p data-ur="مصنوعات دکھانے اور آرڈر کی درخواست کے لیے۔" data-en="Display products and receive order enquiries.">مصنوعات دکھانے اور آرڈر کی درخواست کے لیے۔</p><div class="actions"><a class="btn small order-link" href="#contact" data-order="Online Shop" data-ur="آرڈر کریں" data-en="Request">آرڈر کریں</a><button class="btn alt small preview-btn" data-title="Online Shop" data-desc-ur="پروڈکٹ کارڈز، قیمتیں اور آرڈر رابطہ۔" data-desc-en="Product cards, prices, and order contact." data-ur="پری ویو" data-en="Preview">پری ویو</button></div></div></article>
+<article class="card" data-category="portfolio" data-name="portfolio personal profile"><div class="preview">🎨</div><div class="card-body"><h3 data-ur="ذاتی پورٹ فولیو" data-en="Personal Portfolio">ذاتی پورٹ فولیو</h3><p data-ur="اپنے کام، مہارتوں اور پروجیکٹس دکھانے کے لیے۔" data-en="Showcase your work, skills, and projects.">اپنے کام، مہارتوں اور پروجیکٹس دکھانے کے لیے۔</p><div class="actions"><a class="btn small order-link" href="#contact" data-order="Personal Portfolio" data-ur="آرڈر کریں" data-en="Request">آرڈر کریں</a><button class="btn alt small preview-btn" data-title="Personal Portfolio" data-desc-ur="ذاتی تعارف، مہارتیں اور کام کے نمونے۔" data-desc-en="Personal introduction, skills, and work samples." data-ur="پری ویو" data-en="Preview">پری ویو</button></div></div></article>
+<article class="card" data-category="blog" data-name="blog news articles"><div class="preview">📰</div><div class="card-body"><h3 data-ur="بلاگ ویب سائٹ" data-en="Blog Website">بلاگ ویب سائٹ</h3><p data-ur="مضامین، خبریں اور معلوماتی تحریروں کے لیے۔" data-en="For articles, news, and informational posts.">مضامین، خبریں اور معلوماتی تحریروں کے لیے۔</p><div class="actions"><a class="btn small order-link" href="#contact" data-order="Blog Website" data-ur="آرڈر کریں" data-en="Request">آرڈر کریں</a><button class="btn alt small preview-btn" data-title="Blog Website" data-desc-ur="مضامین اور بلاگ پوسٹس کے لیے نمونہ لے آؤٹ۔" data-desc-en="A sample layout for articles and blog posts." data-ur="پری ویو" data-en="Preview">پری ویو</button></div></div></article>
+<article class="card" data-category="education" data-name="education school academy course"><div class="preview">📚</div><div class="card-body"><h3 data-ur="تعلیمی ویب سائٹ" data-en="Education Website">تعلیمی ویب سائٹ</h3><p data-ur="اسکول، اکیڈمی یا آن لائن کورسز کے لیے۔" data-en="For schools, academies, or online courses.">اسکول، اکیڈمی یا آن لائن کورسز کے لیے۔</p><div class="actions"><a class="btn small order-link" href="#contact" data-order="Education Website" data-ur="آرڈر کریں" data-en="Request">آرڈر کریں</a><button class="btn alt small preview-btn" data-title="Education Website" data-desc-ur="کورسز، اساتذہ اور داخلے کی معلومات۔" data-desc-en="Courses, teachers, and admission information." data-ur="پری ویو" data-en="Preview">پری ویو</button></div></div></article>
+<article class="card" data-category="business" data-name="restaurant food cafe"><div class="preview">🍽️</div><div class="card-body"><h3 data-ur="ریسٹورنٹ ویب سائٹ" data-en="Restaurant Website">ریسٹورنٹ ویب سائٹ</h3><p data-ur="مینو، اوقات اور ریسٹورنٹ کی معلومات کے لیے۔" data-en="For menus, opening hours, and restaurant details.">مینو، اوقات اور ریسٹورنٹ کی معلومات کے لیے۔</p><div class="actions"><a class="btn small order-link" href="#contact" data-order="Restaurant Website" data-ur="آرڈر کریں" data-en="Request">آرڈر کریں</a><button class="btn alt small preview-btn" data-title="Restaurant Website" data-desc-ur="مینو، ریسٹورنٹ کا تعارف اور رابطہ۔" data-desc-en="Menu, restaurant introduction, and contact details." data-ur="پری ویو" data-en="Preview">پری ویو</button></div></div></article>
+</div><p id="noResults" class="note hidden" style="text-align:center" data-ur="کوئی ویب سائٹ نہیں ملی۔ دوسرا لفظ تلاش کریں۔" data-en="No websites found. Try another search.">کوئی ویب سائٹ نہیں ملی۔ دوسرا لفظ تلاش کریں۔</p>
+<div class="adbox"><strong>Advertisement Space</strong><br><span class="note" data-ur="Google AdSense کا اصل اشتہار صرف منظوری اور اصل کوڈ شامل کرنے کے بعد دکھائی دے گا۔" data-en="Real Google AdSense ads will appear only after approval and adding the official ad code.">Google AdSense کا اصل اشتہار صرف منظوری اور اصل کوڈ شامل کرنے کے بعد دکھائی دے گا۔</span></div>
+</div></section>
+
+<section id="sell"><div class="wrap"><div class="section-head"><h2 data-ur="اپنی ویب سائٹ بنوائیں" data-en="Get Your Website Made">اپنی ویب سائٹ بنوائیں</h2><p data-ur="اپنے کاروبار یا پروجیکٹ کے لیے ویب سائٹ کی درخواست بھیجیں۔" data-en="Send a request for a website for your business or project.">اپنے کاروبار یا پروجیکٹ کے لیے ویب سائٹ کی درخواست بھیجیں۔</p></div>
+<div class="split">
+<div class="panel"><h3 data-ur="ویب سائٹ سروسز" data-en="Website Services">ویب سائٹ سروسز</h3><p data-ur="یہاں موجود ڈیزائن نمونے ہیں۔ اپنی ضرورت بتائیں، پھر کام، قیمت اور وقت پر باہمی اتفاق کیا جا سکتا ہے۔" data-en="These are design samples. Tell us what you need, then discuss the scope, price, and timeline before starting.">یہاں موجود ڈیزائن نمونے ہیں۔ اپنی ضرورت بتائیں، پھر کام، قیمت اور وقت پر باہمی اتفاق کیا جا سکتا ہے۔</p><ul><li>Business & Shop Websites</li><li>Portfolio & Blog Websites</li><li>Education Websites</li><li>Custom Design</li></ul><a class="btn" href="#contact" data-ur="درخواست دیں" data-en="Send a Request">درخواست دیں</a></div>
+<div class="panel"><h3 data-ur="Google AdSense" data-en="Google AdSense">Google AdSense</h3><p data-ur="یہ ویب سائٹ ابھی صرف اشتہار کی جگہ رکھتی ہے۔ AdSense خودکار طور پر فعال نہیں ہوتا؛ منظوری، پالیسیوں کی پابندی اور اصل اشتہاری کوڈ ضروری ہیں۔" data-en="This site currently has an ad placeholder only. AdSense does not activate automatically; approval, policy compliance, and the official ad code are required.">یہ ویب سائٹ ابھی صرف اشتہار کی جگہ رکھتی ہے۔ AdSense خودکار طور پر فعال نہیں ہوتا؛ منظوری، پالیسیوں کی پابندی اور اصل اشتہاری کوڈ ضروری ہیں۔</p><p class="note" data-ur="AdSense اکاؤنٹ کے لیے Google کی عمر اور اکاؤنٹ کی شرائط پوری کریں۔ نابالغ صارف والدین یا سرپرست کی مدد لیں۔" data-en="Follow Google's age and account requirements for AdSense. Minors should ask a parent or guardian to help.">AdSense اکاؤنٹ کے لیے Google کی عمر اور اکاؤنٹ کی شرائط پوری کریں۔ نابالغ صارف والدین یا سرپرست کی مدد لیں۔</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><h2 data-ur="ہم سے رابطہ کریں" data-en="Contact Us">ہم سے رابطہ کریں</h2><p data-ur="اپنی تفصیل اور ویب سائٹ کی ضرورت لکھیں۔" data-en="Share your details and tell us what kind of website you need.">اپنی تفصیل اور ویب سائٹ کی ضرورت لکھیں۔</p></div>
+<div class="panel" style="max-width:700px;margin:auto"><p class="note" style="text-align:center;margin-top:0"><a class="btn alt small" href="https://wa.me/923074958500" target="_blank" rel="noopener">WhatsApp: 0307 4958500</a></p><form id="contactForm">
+<input id="customerName" name="name" autocomplete="name" required data-ph-ur="آپ کا نام" data-ph-en="Your name" placeholder="آپ کا نام">
+<input id="customerEmail" name="email" autocomplete="email" type="email" data-ph-ur="ای میل (اختیاری)" data-ph-en="Email (optional)" placeholder="ای میل (اختیاری)">
+<select id="websiteType"><option value="" data-ur="ویب سائٹ کی قسم منتخب کریں" data-en="Choose website type">ویب سائٹ کی قسم منتخب کریں</option><option>Business Website</option><option>Online Shop</option><option>Personal Portfolio</option><option>Blog Website</option><option>Education Website</option><option>Restaurant Website</option><option>Other</option></select>
+<textarea id="message" name="message" required data-ph-ur="اپنی ضرورت بتائیں..." data-ph-en="Tell us what you need..." placeholder="اپنی ضرورت بتائیں..."></textarea>
+<button class="btn" type="submit" data-ur="WhatsApp پر درخواست بھیجیں" data-en="Send Request on WhatsApp">WhatsApp پر درخواست بھیجیں</button>
+<p class="note" data-ur="آپ کی درخواست WhatsApp پر بھیجی جائے گی۔ ہمارا رابطہ نمبر: 0307 4958500" data-en="Your request will be sent through WhatsApp. Contact: 0307 4958500">آپ کی درخواست WhatsApp پر بھیجی جائے گی۔ ہمارا رابطہ نمبر: 0307 4958500</p>
+</form></div></div></section>
+<section id="policies"><div class="wrap"><div class="split">
+<div class="panel"><h3 data-ur="پرائیویسی پالیسی" data-en="Privacy Policy">پرائیویسی پالیسی</h3><p data-ur="اس جامد ویب سائٹ پر فارم کی تفصیل ہمارے سرور پر محفوظ نہیں ہوتی۔ فارم جمع کرنے پر آپ کی فراہم کردہ معلومات WhatsApp میں پیغام کے طور پر کھلتی ہیں، جسے آپ خود بھیجتے ہیں۔ غیر ضروری ذاتی یا حساس معلومات نہ بھیجیں۔" data-en="This static website does not store form details on our server. Submitting the form opens a WhatsApp message containing the details you entered; you choose whether to send it. Do not share unnecessary personal or sensitive information.">اس جامد ویب سائٹ پر فارم کی تفصیل ہمارے سرور پر محفوظ نہیں ہوتی۔ فارم جمع کرنے پر آپ کی فراہم کردہ معلومات WhatsApp میں پیغام کے طور پر کھلتی ہیں، جسے آپ خود بھیجتے ہیں۔ غیر ضروری ذاتی یا حساس معلومات نہ بھیجیں۔</p></div>
+<div class="panel"><h3 data-ur="شرائط و ضوابط" data-en="Terms & Conditions">شرائط و ضوابط</h3><p data-ur="ویب سائٹ کے ڈیزائن نمونے صرف مثال کے لیے ہیں۔ کام شروع کرنے سے پہلے فیچرز، قیمت، ادائیگی، ڈیلیوری کا وقت اور تبدیلیوں کی تفصیل WhatsApp پر تحریری طور پر طے کریں۔ کسی بھی آرڈر کی تکمیل باہمی اتفاق کے بعد ہوگی۔" data-en="Website designs are samples. Before work begins, agree in writing on features, price, payment, delivery time, and revisions through WhatsApp. Orders proceed only after both sides agree.">ویب سائٹ کے ڈیزائن نمونے صرف مثال کے لیے ہیں۔ کام شروع کرنے سے پہلے فیچرز، قیمت، ادائیگی، ڈیلیوری کا وقت اور تبدیلیوں کی تفصیل WhatsApp پر تحریری طور پر طے کریں۔ کسی بھی آرڈر کی تکمیل باہمی اتفاق کے بعد ہوگی۔</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Saad Web Store — <span data-ur="تمام حقوق محفوظ ہیں" data-en="All Rights Reserved">تمام حقوق محفوظ ہیں</span><br><a href="#policies" class="note">Privacy Policy · Terms</a><br><button class="btn alt small admin-launch" id="adminOpen" type="button">Admin Dashboard</button></div></footer>
+<div class="admin-modal" id="adminModal" aria-hidden="true"><div class="admin-box" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><h2 id="adminTitle">Admin Dashboard</h2><button class="btn alt small" id="adminClose" type="button">Close ✕</button></div>
+<p class="admin-note">Demo dashboard only: listings are saved in this browser on this device and will not automatically appear for other visitors. PIN 2468 is visible in the page source and is NOT secure. A public multi-user admin system requires a secure server, database, and private authentication.</p>
+<div id="adminLogin"><label for="adminPin">Admin PIN</label><div class="actions"><input id="adminPin" type="password" inputmode="numeric" placeholder="Enter PIN"><button class="btn" id="adminLoginBtn" type="button">Login</button></div><p class="note">Demo PIN: 2468 (change it in the HTML before publishing; do not treat this as secure).</p></div>
+<div id="adminPanel" class="hidden"><h3 id="listingFormTitle">Add a website</h3><form id="listingForm"><div class="admin-grid"><input id="listingName" required placeholder="Website name"><select id="listingCategory"><option value="business">Business</option><option value="shop">Online Shop</option><option value="portfolio">Portfolio</option><option value="blog">Blog</option><option value="education">Education</option></select><input id="listingPrice" placeholder="Price (e.g. Rs. 5,000)"><input id="listingIcon" maxlength="8" placeholder="Emoji (e.g. 🌐)"><input id="listingImage" type="url" placeholder="Image URL (optional)"><input id="listingLink" type="url" placeholder="Demo website URL (optional)"><textarea id="listingDescription" required placeholder="Short description" style="grid-column:1/-1"></textarea></div><div class="actions" style="margin-top:10px"><button class="btn" type="submit" id="listingSave">Save website</button><button class="btn alt" type="button" id="listingCancel">Cancel edit</button></div></form><h3>Manage added websites</h3><div class="admin-list" id="adminListingList"></div></div>
+</div></div>
+
+<script>
+// Replace with your WhatsApp number. Pakistan example: 923001234567 (no + sign).
+const WHATSAPP_NUMBER = "923074958500";
+let currentLang = "ur";
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function setLanguage(lang){
+ currentLang=lang;
+ document.documentElement.lang=lang;
+ document.body.dir=lang==='ur'?'rtl':'ltr';
+ document.getElementById('urduBtn').classList.toggle('active',lang==='ur');
+ document.getElementById('englishBtn').classList.toggle('active',lang==='en');
+ document.querySelectorAll('[data-ur][data-en]').forEach(el=>{
+  if(el.tagName==='OPTION') return;
+  el.textContent=el.dataset[lang];
+ });
+ document.querySelectorAll('[data-ph-ur][data-ph-en]').forEach(el=>el.placeholder=el.dataset['ph'+(lang==='ur'?'Ur':'En')]);
+ document.getElementById('search').setAttribute('aria-label',lang==='ur'?'ویب سائٹ تلاش کریں':'Search websites');
+ document.getElementById('category').options[0].textContent=lang==='ur'?'تمام اقسام':'All Categories';
+ document.getElementById('category').style.direction=lang==='ur'?'rtl':'ltr';
+ document.getElementById('search').style.direction=lang==='ur'?'rtl':'ltr';
+}
+document.getElementById('urduBtn').addEventListener('click',()=>setLanguage('ur'));
+document.getElementById('englishBtn').addEventListener('click',()=>setLanguage('en'));
+
+// Hide the entire top navigation while scrolling down; reveal it while scrolling up.
+const pageHeader=document.querySelector('header');
+let lastScrollY=window.scrollY;
+window.addEventListener('scroll',()=>{
+ const currentScrollY=window.scrollY;
+ if(currentScrollY<=8 || currentScrollY<lastScrollY-3){
+  pageHeader.classList.remove('header-hidden');
+ }else if(currentScrollY>lastScrollY+3 && currentScrollY>80){
+  pageHeader.classList.add('header-hidden');
+ }
+ lastScrollY=currentScrollY;
+},{passive:true});
+
+const search=document.getElementById('search'),category=document.getElementById('category');
+function filterCards(){
+ const q=search.value.trim().toLowerCase(),c=category.value;let shown=0;
+ document.querySelectorAll('#demoGrid .card').forEach(card=>{const ok=((card.dataset.name||'')+' '+card.innerText).toLowerCase().includes(q)&&(c==='all'||card.dataset.category===c);card.classList.toggle('hidden',!ok);if(ok)shown++;});
+ document.getElementById('noResults').classList.toggle('hidden',shown!==0);
+}
+search.addEventListener('input',filterCards);category.addEventListener('change',filterCards);
+document.querySelectorAll('.preview-btn').forEach(btn=>btn.addEventListener('click',()=>{
+ const title=btn.dataset.title,desc=btn.dataset['desc'+(currentLang==='ur'?'Ur':'En')];
+ alert(title+'\\n\\n'+desc+'\\n\\n'+(currentLang==='ur'?'یہ ایک ڈیمو پری ویو ہے۔ مکمل ویب سائٹ کے لیے درخواست دیں۔':'This is a demo preview. Send a request for a complete website.'));
+}));
+document.querySelectorAll('.order-link').forEach(link=>link.addEventListener('click',()=>{document.getElementById('websiteType').value=link.dataset.order;}));
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('customerName').value.trim(),email=document.getElementById('customerEmail').value.trim(),type=document.getElementById('websiteType').value||'Not selected',message=document.getElementById('message').value.trim();
+ if(!WHATSAPP_NUMBER){alert(currentLang==='ur'?'WhatsApp رابطہ نمبر دستیاب نہیں۔':'WhatsApp contact number is unavailable.');return;}
+ const body=`Saad Web Store Website Request\nName: ${name}\nEmail: ${email}\nWebsite: ${type}\nDetails: ${message}`;
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(body)}`,'_blank');
+});
+
+// Browser-only demo catalogue manager. For public multi-user management, connect a secure backend.
+const ADMIN_PIN = '2468'; // DEMO ONLY: not secure for a public production website.
+const STORE_KEY = 'saadWebStoreListingsV1';
+const adminModal = document.getElementById('adminModal');
+const adminLogin = document.getElementById('adminLogin');
+const adminPanel = document.getElementById('adminPanel');
+const listingForm = document.getElementById('listingForm');
+let editingListingId = null;
+function getListings(){ try{return JSON.parse(localStorage.getItem(STORE_KEY)||'[]')}catch(e){return []} }
+function saveListings(items){ localStorage.setItem(STORE_KEY,JSON.stringify(items)); }
+function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); }
+function renderManagedListings(){
+ const items=getListings();
+ const list=document.getElementById('adminListingList');
+ list.innerHTML=items.length?items.map(item=>`<div class="admin-item"><span><b>${escapeHTML(item.name)}</b> · ${escapeHTML(item.price||'Price on request')}</span><div class="admin-actions"><button class="btn alt small" type="button" data-edit="${escapeHTML(item.id)}">Edit</button><button class="btn alt small" type="button" data-delete="${escapeHTML(item.id)}">Delete</button></div></div>`).join(''):'<p class="note">No added websites yet.</p>';
+ list.querySelectorAll('[data-edit]').forEach(btn=>btn.addEventListener('click',()=>editListing(btn.dataset.edit)));
+ list.querySelectorAll('[data-delete]').forEach(btn=>btn.addEventListener('click',()=>{if(confirm('Delete this website?')){saveListings(getListings().filter(x=>x.id!==btn.dataset.delete));renderManagedListings();renderManagedCards();}}));
+}
+function safeWebURL(value){try{const u=new URL(value);return ['https:'].includes(u.protocol)?u.href:''}catch(e){return ''}}
+function renderManagedCards(){
+ const grid=document.getElementById('demoGrid');
+ grid.querySelectorAll('[data-managed="yes"]').forEach(el=>el.remove());
+ getListings().forEach(item=>{
+  const card=document.createElement('article'); card.className='card'; card.dataset.managed='yes'; card.dataset.category=item.category; card.dataset.name=(item.name+' '+item.description).toLowerCase();
+  const imageURL=safeWebURL(item.image||''),demoURL=safeWebURL(item.link||'');
+  const preview=imageURL?`<img src="${escapeHTML(imageURL)}" alt="${escapeHTML(item.name)}" style="width:100%;height:145px;object-fit:cover">`:`<div class="preview">${escapeHTML(item.icon||'🌐')}</div>`;
+  const demo=demoURL?`<a class="btn alt small" href="${escapeHTML(demoURL)}" target="_blank" rel="noopener">${currentLang==='ur'?'ڈیمو کھولیں':'Open demo'}</a>`:'';
+  card.innerHTML=`${preview}<div class="card-body"><h3>${escapeHTML(item.name)}</h3><p>${escapeHTML(item.description)}</p><p><b>${escapeHTML(item.price||'Price on request')}</b></p><div class="actions"><a class="btn small" href="#contact" data-managed-order="${escapeHTML(item.name)}">${currentLang==='ur'?'آرڈر کریں':'Request'}</a>${demo}</div></div>`;
+  grid.appendChild(card);
+ });
+ cardFilterRefresh();
+}
+function cardFilterRefresh(){if(typeof filterCards==='function')filterCards();}
+function resetListingForm(){editingListingId=null;listingForm.reset();document.getElementById('listingFormTitle').textContent='Add a website';document.getElementById('listingSave').textContent='Save website';}
+function editListing(id){const item=getListings().find(x=>x.id===id);if(!item)return;editingListingId=id;document.getElementById('listingName').value=item.name;document.getElementById('listingCategory').value=item.category;document.getElementById('listingPrice').value=item.price||'';document.getElementById('listingIcon').value=item.icon||'';document.getElementById('listingImage').value=item.image||'';document.getElementById('listingLink').value=item.link||'';document.getElementById('listingDescription').value=item.description;document.getElementById('listingFormTitle').textContent='Edit website';document.getElementById('listingSave').textContent='Update website';}
+document.getElementById('adminOpen').addEventListener('click',()=>{adminModal.classList.add('open');adminModal.setAttribute('aria-hidden','false');});
+document.getElementById('adminClose').addEventListener('click',()=>{adminModal.classList.remove('open');adminModal.setAttribute('aria-hidden','true');});
+adminModal.addEventListener('click',e=>{if(e.target===adminModal){adminModal.classList.remove('open');adminModal.setAttribute('aria-hidden','true');}});
+document.getElementById('adminLoginBtn').addEventListener('click',()=>{if(document.getElementById('adminPin').value===ADMIN_PIN){adminLogin.classList.add('hidden');adminPanel.classList.remove('hidden');renderManagedListings();}else alert('Incorrect PIN');});
+listingForm.addEventListener('submit',e=>{e.preventDefault();const items=getListings();const item={id:editingListingId||('site-'+Date.now()),name:document.getElementById('listingName').value.trim(),category:document.getElementById('listingCategory').value,price:document.getElementById('listingPrice').value.trim(),icon:document.getElementById('listingIcon').value.trim()||'🌐',image:safeWebURL(document.getElementById('listingImage').value.trim()),link:safeWebURL(document.getElementById('listingLink').value.trim()),description:document.getElementById('listingDescription').value.trim()};const index=items.findIndex(x=>x.id===item.id);if(index>=0)items[index]=item;else items.push(item);saveListings(items);resetListingForm();renderManagedListings();renderManagedCards();alert('Website saved in this browser.');});
+document.getElementById('listingCancel').addEventListener('click',resetListingForm);
+document.getElementById('demoGrid').addEventListener('click',e=>{const link=e.target.closest('[data-managed-order]');if(link){document.getElementById('websiteType').value='Other';document.getElementById('message').value='I am interested in: '+link.dataset.managedOrder;}});
+renderManagedCards();
+
+</script>
+</body></html>
