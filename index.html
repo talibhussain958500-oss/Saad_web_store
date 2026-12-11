@@ -4,9 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Saad Web Store - Websites, digital services and creative solutions.">
-<meta name="google-site-verification" content="">
-<title>Saad Web Store</title>
+<meta name="theme-color" content="#07152b">
+<meta name="description" content="Saad Web Store — Professional websites, graphic design and creative digital solutions.">
+<meta property="og:title" content="Saad Web Store">
+<meta property="og:description" content="Creative digital solutions for your ideas and business.">
+<title>Saad Web Store | Creative Digital Solutions</title>
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEBPQSHNLH"></script>
@@ -17,324 +19,766 @@ gtag('js', new Date());
 gtag('config', 'G-FEBPQSHNLH');
 </script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
+:root{
+ --bg:#07152b;
+ --bg2:#0b1d38;
+ --panel:#102544;
+ --gold:#e9bd68;
+ --gold2:#ffdf9a;
+ --white:#f7f9ff;
+ --muted:#a9b8cc;
+ --line:rgba(255,255,255,.11);
+ --blue:#3988ff;
+ --green:#20c997;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f4f7fb;color:#172033;line-height:1.7}
-header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:#101d35;color:white;padding:13px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:transform .3s}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+ background:var(--bg);color:var(--white);
+ font-family:Inter,Arial,sans-serif;
+ line-height:1.7;overflow-x:hidden
+}
+body[dir="rtl"]{font-family:"Noto Nastaliq Urdu",Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.container{width:min(1160px,91%);margin:auto}
+.gold{color:var(--gold)}
+.muted{color:var(--muted)}
+.section{padding:95px 0;position:relative}
+.section-heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.eyebrow{
+ display:inline-block;color:var(--gold);font-size:12px;
+ letter-spacing:2px;text-transform:uppercase;font-weight:800;
+ border:1px solid rgba(233,189,104,.3);
+ padding:7px 14px;border-radius:30px;margin-bottom:15px
+}
+.section-heading h2{font-size:clamp(27px,4vw,42px);line-height:1.3;margin-bottom:12px}
+.section-heading p{color:var(--muted);font-size:15px}
+.btn{
+ display:inline-flex;align-items:center;justify-content:center;gap:9px;
+ padding:13px 23px;border-radius:9px;border:1px solid transparent;
+ background:linear-gradient(135deg,var(--gold2),var(--gold));
+ color:#152039;font-weight:800;font-size:14px;
+ transition:.25s;box-shadow:0 8px 28px rgba(233,189,104,.15)
+}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(233,189,104,.27)}
+.btn-outline{
+ background:transparent;border-color:rgba(233,189,104,.55);
+ color:var(--gold);box-shadow:none
+}
+.btn-outline:hover{background:rgba(233,189,104,.1)}
+/* Header */
+header{
+ position:fixed;top:0;left:0;width:100%;z-index:1000;
+ background:rgba(7,21,43,.88);backdrop-filter:blur(16px);
+ border-bottom:1px solid var(--line);
+ transition:transform .32s ease,background .3s
+}
 header.hide{transform:translateY(-110%)}
-.logo{font-size:21px;font-weight:bold;color:#65d6ff}
-nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-button,.btn{border:0;border-radius:8px;padding:10px 16px;background:#087cf0;color:white;cursor:pointer;font-size:14px}
-button:hover,.btn:hover{opacity:.88}
-#languageBtn{background:#16a085}
-main{padding-top:85px}
-.hero{padding:75px 7%;text-align:center;background:linear-gradient(135deg,#10213f,#075b9e);color:white}
-.hero h1{font-size:36px;margin-bottom:12px}
-.hero p{max-width:650px;margin:0 auto 22px}
-.section{padding:45px 6%;text-align:center}
-.section h2{font-size:27px;margin-bottom:22px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;text-align:center}
-.card{background:white;padding:24px;border-radius:13px;box-shadow:0 4px 18px #152b4512}
-.card h3{margin-bottom:10px;color:#075b9e}
-.card p{font-size:14px;color:#536174}
-.order-box{max-width:550px;margin:auto;background:white;padding:25px;border-radius:13px;box-shadow:0 4px 18px #152b4512}
-input,textarea{width:100%;padding:12px;margin:8px 0 14px;border:1px solid #ccd5e1;border-radius:8px;font-size:15px}
-textarea{min-height:100px;resize:vertical}
-label{display:block;text-align:start;font-size:14px}
-footer{background:#101d35;color:white;text-align:center;padding:25px}
-.modal{display:none;position:fixed;inset:0;background:#0009;z-index:2000;padding:18px;overflow:auto}
-.modal-content{background:white;color:#172033;max-width:550px;margin:7vh auto;padding:25px;border-radius:13px;position:relative}
-.close{float:left;background:#e74c3c}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0}
-.stat{background:#eef5ff;padding:18px;border-radius:10px;text-align:center}
-.stat strong{display:block;font-size:25px;color:#075b9e}
+.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;white-space:nowrap}
+.brand-mark{
+ width:39px;height:39px;border-radius:12px;
+ display:grid;place-items:center;
+ background:linear-gradient(135deg,var(--gold2),var(--gold));
+ color:#10203a;font-size:19px;font-weight:900;
+ box-shadow:0 5px 20px #e9bd6833
+}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{font-size:13px;color:#d7e1ef;transition:.2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+#languageBtn{
+ border:1px solid rgba(233,189,104,.45);background:transparent;
+ color:var(--gold);padding:9px 13px;border-radius:8px;font-weight:700
+}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:8px}
+/* Hero */
+.hero{
+ min-height:730px;padding:155px 0 95px;position:relative;overflow:hidden;
+ display:flex;align-items:center;
+ background:
+ radial-gradient(ellipse at 80% 30%,rgba(34,104,190,.24),transparent 38%),
+ radial-gradient(ellipse at 15% 80%,rgba(233,189,104,.09),transparent 35%),
+ linear-gradient(135deg,#07152b,#0b2040 60%,#07152b)
+}
+.hero:before{
+ content:"";position:absolute;width:500px;height:500px;border-radius:50%;
+ border:1px solid rgba(233,189,104,.13);right:-190px;top:80px;
+ box-shadow:0 0 0 45px rgba(233,189,104,.025),0 0 0 90px rgba(233,189,104,.02)
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;position:relative;z-index:1}
+.hero-copy .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(37px,5.3vw,65px);line-height:1.18;font-weight:900;margin-bottom:22px;letter-spacing:-1.5px}
+.hero h1 span{color:var(--gold)}
+.hero-copy>p{font-size:16px;color:#b7c5d8;max-width:590px;margin-bottom:30px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
+.hero-note{display:flex;align-items:center;gap:13px;margin-top:35px;color:#aebdd0;font-size:12px}
+.live-dot{width:9px;height:9px;background:var(--green);border-radius:50%;box-shadow:0 0 0 5px #20c99722}
+.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+.orbit{
+ width:310px;height:310px;border-radius:50%;
+ border:1px solid rgba(233,189,104,.3);
+ display:grid;place-items:center;position:relative;
+ box-shadow:0 0 80px rgba(46,126,218,.13),inset 0 0 55px rgba(46,126,218,.09);
+ animation:float 5s ease-in-out infinite
+}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(233,189,104,.16);border-radius:50%}
+.orbit:before{inset:25px}.orbit:after{inset:-25px}
+.orbit-logo{
+ width:170px;height:170px;border-radius:36px;
+ display:grid;place-items:center;
+ background:linear-gradient(145deg,#18365c,#0c1e38);
+ border:1px solid rgba(233,189,104,.45);
+ box-shadow:0 25px 80px #0008;
+ color:var(--gold);font-size:65px;font-weight:900
+}
+.float-card{
+ position:absolute;background:#122b4b;border:1px solid var(--line);
+ border-radius:12px;padding:13px 17px;box-shadow:0 15px 40px #0005;
+ font-size:12px;color:#dce7f4
+}
+.float-card b{display:block;color:var(--gold);font-size:14px}
+.fc-one{top:45px;right:0}.fc-two{bottom:45px;left:0}
+@keyframes float{50%{transform:translateY(-13px)}}
+/* Trust strip */
+.trust-strip{border-block:1px solid var(--line);background:#0a1b34}
+.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:23px 0;text-align:center}
+.trust-item strong{display:block;color:var(--gold);font-size:18px}
+.trust-item span{color:var(--muted);font-size:12px}
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{
+ background:linear-gradient(145deg,#102746,#0b1c35);
+ border:1px solid var(--line);border-radius:16px;padding:28px;
+ transition:.3s;position:relative;overflow:hidden
+}
+.service-card:after{
+ content:"";position:absolute;width:120px;height:120px;border-radius:50%;
+ background:#e9bd680d;top:-55px;right:-45px;transition:.3s
+}
+.service-card:hover{transform:translateY(-7px);border-color:#e9bd6877;box-shadow:0 18px 45px #0003}
+.service-icon{
+ width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+ background:rgba(233,189,104,.12);color:var(--gold);font-size:24px;margin-bottom:20px
+}
+.service-card h3{font-size:18px;margin-bottom:10px}
+.service-card p{color:var(--muted);font-size:13px}
+/* About */
+.about{background:linear-gradient(180deg,#0a1b34,#0b1d38)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-visual{
+ min-height:330px;border:1px solid rgba(233,189,104,.25);border-radius:20px;
+ background:radial-gradient(circle at 50% 45%,#204a73,#102745 55%,#0b1b33);
+ display:grid;place-items:center;position:relative;overflow:hidden
+}
+.about-visual strong{font-size:clamp(42px,7vw,75px);color:var(--gold);letter-spacing:-3px}
+.about-visual span{position:absolute;bottom:28px;color:#c0cede;font-size:12px;letter-spacing:3px}
+.about-copy h2{font-size:clamp(28px,4vw,40px);line-height:1.3;margin-bottom:18px}
+.about-copy p{color:var(--muted);font-size:14px;margin-bottom:20px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px}
+.about-point{font-size:13px;color:#dce6f2}
+.about-point:before{content:"✓";color:var(--gold);font-weight:900;margin-left:8px}
+/* Portfolio */
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.portfolio-card{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#102544}
+.portfolio-art{height:190px;display:grid;place-items:center;font-size:43px;color:var(--gold);background:linear-gradient(135deg,#183d65,#0b1d37)}
+.portfolio-card:nth-child(2) .portfolio-art{background:linear-gradient(135deg,#44365d,#132b4a)}
+.portfolio-card:nth-child(3) .portfolio-art{background:linear-gradient(135deg,#24534f,#102a45)}
+.portfolio-info{padding:20px}
+.portfolio-info h3{font-size:16px;margin-bottom:6px}
+.portfolio-info p{font-size:12px;color:var(--muted)}
+/* Process */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.process-card{text-align:center;padding:25px 16px;border:1px solid var(--line);border-radius:14px;background:#0c203c}
+.process-num{font-size:29px;color:var(--gold);font-weight:900;margin-bottom:10px}
+.process-card h3{font-size:15px;margin-bottom:7px}
+.process-card p{font-size:12px;color:var(--muted)}
+/* Contact */
+.contact{background:linear-gradient(180deg,#0a1b34,#07152b)}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}
+.contact-info{padding:15px 0}
+.contact-info h3{font-size:25px;margin-bottom:12px}
+.contact-info>p{color:var(--muted);font-size:14px;margin-bottom:25px}
+.contact-detail{display:flex;gap:13px;align-items:center;margin:17px 0;color:#dce6f2;font-size:13px}
+.contact-detail span:first-child{
+ width:42px;height:42px;display:grid;place-items:center;
+ background:#e9bd6819;color:var(--gold);border-radius:12px;font-size:18px
+}
+.contact-form{
+ background:#102544;border:1px solid var(--line);padding:30px;border-radius:17px;
+ box-shadow:0 20px 60px #0002
+}
+.contact-form h3{font-size:22px;margin-bottom:5px}
+.contact-form>p{color:var(--muted);font-size:12px;margin-bottom:20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.field{margin-bottom:13px}
+.field.full{grid-column:1/-1}
+.field label{display:block;font-size:12px;color:#d9e4f1;margin-bottom:6px}
+.field input,.field textarea,.field select{
+ width:100%;padding:13px 14px;border:1px solid #ffffff20;
+ border-radius:8px;background:#091b34;color:white;outline:none;font-size:13px
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}
+.field textarea{min-height:115px;resize:vertical}
+.field select option{background:#102544}
+.form-status{font-size:12px;margin-top:12px;color:var(--gold);overflow-wrap:anywhere}
+.form-status a{color:var(--green);text-decoration:underline}
+.submit-btn{width:100%;margin-top:5px}
+.privacy-note{font-size:10px;color:#8496ad;margin-top:12px}
+/* Footer */
+footer{background:#040d1b;border-top:1px solid var(--line);padding:35px 0 20px}
+.footer-main{display:flex;justify-content:space-between;gap:25px;align-items:center;padding-bottom:25px}
+.footer-main p{font-size:12px;color:var(--muted);max-width:420px;margin-top:8px}
+.footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:12px;color:#b9c7d8}
+.footer-bottom{border-top:1px solid var(--line);padding-top:18px;text-align:center;color:#7f91a8;font-size:11px}
+/* Admin */
+.admin-modal{display:none;position:fixed;inset:0;background:#000c;z-index:3000;padding:15px;overflow:auto}
+.admin-box{max-width:760px;margin:5vh auto;background:#0d213d;border:1px solid #ffffff20;border-radius:16px;padding:25px;color:white}
+.admin-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.close-btn{background:#243c5b;color:white;border:0;border-radius:7px;padding:8px 13px}
+.admin-box input{width:100%;padding:12px;border:1px solid #ffffff25;border-radius:8px;background:#07172d;color:white;margin:7px 0 13px}
+.admin-box label{font-size:12px}
+.admin-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
+.admin-stat{background:#142f50;padding:18px;border-radius:10px;color:#aebdd0;font-size:12px}
+.admin-stat strong{display:block;color:var(--gold);font-size:25px}
+.order-entry{background:#142f50;border:1px solid #ffffff12;padding:15px;border-radius:10px;margin:12px 0;overflow-wrap:anywhere}
+.order-entry h4{color:var(--gold);margin-bottom:5px}
+.order-entry p{font-size:12px;color:#d2ddeb;margin:4px 0}
+.admin-message{font-size:12px;color:var(--gold);margin-top:10px}
 #adminPanel{display:none}
-.small{font-size:13px;color:#687589}
-@media(max-width:600px){
- header{padding:10px 3%;flex-wrap:wrap}
- nav{gap:9px}
- nav a{font-size:12px}
- .hero h1{font-size:28px}
- main{padding-top:110px}
+#adminLoginForm{display:block}
+.admin-tools{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+.admin-tools button{padding:9px 13px;border-radius:7px;border:0;background:#24496e;color:white}
+.admin-tools .logout{background:#8f3442}
+.whatsapp-float{
+ position:fixed;bottom:20px;left:20px;z-index:900;
+ width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+ background:#20c767;color:white;font-size:25px;
+ box-shadow:0 8px 25px #0005;transition:.2s
+}
+.whatsapp-float:hover{transform:translateY(-4px)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:900px){
+ .hero-grid{grid-template-columns:1fr;text-align:center}
+ .hero-copy>p{margin-inline:auto}
+ .hero-buttons,.hero-note{justify-content:center}
+ .hero-art{min-height:340px}
+ .services-grid,.portfolio-grid{grid-template-columns:repeat(2,1fr)}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .process-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+ .navbar{min-height:68px;flex-wrap:wrap;padding:10px 0}
+ .menu-toggle{display:block}
+ .nav-links{
+  display:none;position:absolute;top:68px;right:0;left:0;
+  padding:18px 5%;background:#0a1b34;border-bottom:1px solid var(--line);
+  flex-direction:column;align-items:stretch;gap:15px
+ }
+ .nav-links.open{display:flex}
+ .nav-links a{padding:5px 0}
+ .nav-actions .btn{display:none}
+ .hero{min-height:auto;padding:135px 0 65px}
+ .hero h1{font-size:37px}
+ .hero-copy>p{font-size:14px}
+ .orbit{width:230px;height:230px}
+ .orbit-logo{width:125px;height:125px;font-size:48px}
+ .hero-art{min-height:280px}
+ .fc-one{right:-4px;top:20px}.fc-two{left:-4px;bottom:20px}
+ .trust-inner{grid-template-columns:1fr;gap:18px}
+ .section{padding:70px 0}
+ .services-grid,.portfolio-grid{grid-template-columns:1fr}
+ .process-grid{grid-template-columns:1fr 1fr}
+ .about-points{grid-template-columns:1fr}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+ .contact-form{padding:20px}
+ .footer-main{align-items:flex-start;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
 </style>
 </head>
 
 <body>
 <header id="mainHeader">
-  <div class="logo">Saad Web Store</div>
-  <nav>
-    <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
-    <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
-    <a href="#order" data-ur="آرڈر" data-en="Order">آرڈر</a>
-    <button id="languageBtn" type="button">English</button>
+ <div class="container navbar">
+  <a class="brand" href="#home">
+   <span class="brand-mark">S</span>
+   <span>Saad <span class="gold">Web Store</span></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">☰</button>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
+   <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
+   <a href="#about" data-ur="ہمارے بارے میں" data-en="About">ہمارے بارے میں</a>
+   <a href="#portfolio" data-ur="پورٹ فولیو" data-en="Portfolio">پورٹ فولیو</a>
+   <a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
   </nav>
+  <div class="nav-actions">
+   <button id="languageBtn" type="button">English</button>
+   <a class="btn" href="#contact" data-ur="کام شروع کریں" data-en="Get Started">کام شروع کریں</a>
+  </div>
+ </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <h1 data-ur="Saad Web Store میں خوش آمدید" data-en="Welcome to Saad Web Store">Saad Web Store میں خوش آمدید</h1>
-  <p data-ur="ہم آپ کے لیے جدید ویب سائٹس اور ڈیجیٹل سلوشنز پیش کرتے ہیں۔" data-en="We provide modern websites and digital solutions for your needs.">ہم آپ کے لیے جدید ویب سائٹس اور ڈیجیٹل سلوشنز پیش کرتے ہیں۔</p>
-  <a class="btn" href="#services" data-ur="سروسز دیکھیں" data-en="Explore Services">سروسز دیکھیں</a>
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <span class="eyebrow" data-ur="آپ کے آئیڈیاز، ہماری تخلیق" data-en="YOUR IDEAS, OUR CREATIVITY">آپ کے آئیڈیاز، ہماری تخلیق</span>
+   <h1 data-ur="آپ کے خوابوں کو دیں ایک <span>ڈیجیٹل</span> پہچان" data-en="Give Your Dreams a <span>Digital</span> Identity">آپ کے خوابوں کو دیں ایک <span>ڈیجیٹل</span> پہچان</h1>
+   <p data-ur="ہم جدید ویب سائٹس، گرافک ڈیزائن اور تخلیقی ڈیجیٹل سلوشنز کے ذریعے آپ کے آئیڈیاز کو حقیقت میں بدلنے میں مدد کرتے ہیں۔" data-en="We help turn your ideas into reality with modern websites, graphic design and creative digital solutions.">ہم جدید ویب سائٹس، گرافک ڈیزائن اور تخلیقی ڈیجیٹل سلوشنز کے ذریعے آپ کے آئیڈیاز کو حقیقت میں بدلنے میں مدد کرتے ہیں۔</p>
+   <div class="hero-buttons">
+    <a class="btn" href="#contact" data-ur="اپنا پروجیکٹ شروع کریں →" data-en="Start Your Project →">اپنا پروجیکٹ شروع کریں →</a>
+    <a class="btn btn-outline" href="#services" data-ur="سروسز دیکھیں" data-en="Explore Services">سروسز دیکھیں</a>
+   </div>
+   <div class="hero-note"><span class="live-dot"></span><span data-ur="آپ کے نئے آئیڈیا کے لیے تیار" data-en="Ready for your next idea">آپ کے نئے آئیڈیا کے لیے تیار</span></div>
+  </div>
+  <div class="hero-art">
+   <div class="orbit"><div class="orbit-logo">SWS</div></div>
+   <div class="float-card fc-one">✦ <b data-ur="جدید ڈیزائن" data-en="Modern Design">جدید ڈیزائن</b><span data-ur="خوبصورت اور منفرد" data-en="Beautiful & unique">خوبصورت اور منفرد</span></div>
+   <div class="float-card fc-two">◆ <b data-ur="ڈیجیٹل حل" data-en="Digital Solutions">ڈیجیٹل حل</b><span data-ur="آپ کے کام کے لیے" data-en="For your business">آپ کے کام کے لیے</span></div>
+  </div>
+ </div>
 </section>
+
+<div class="trust-strip">
+ <div class="container trust-inner">
+  <div class="trust-item"><strong>Creative</strong><span data-ur="تخلیقی سوچ" data-en="Creative thinking">تخلیقی سوچ</span></div>
+  <div class="trust-item"><strong>Responsive</strong><span data-ur="ہر اسکرین کے لیے" data-en="For every screen">ہر اسکرین کے لیے</span></div>
+  <div class="trust-item"><strong>Dedicated</strong><span data-ur="کام پر مکمل توجہ" data-en="Focused on your project">کام پر مکمل توجہ</span></div>
+ </div>
+</div>
 
 <section class="section" id="services">
-  <h2 data-ur="ہماری سروسز" data-en="Our Services">ہماری سروسز</h2>
-  <div class="cards">
-    <div class="card">
-      <h3 data-ur="ویب سائٹ ڈیزائن" data-en="Website Design">ویب سائٹ ڈیزائن</h3>
-      <p data-ur="آپ کے کاروبار کے لیے خوبصورت اور موبائل فرینڈلی ویب سائٹس۔" data-en="Beautiful and mobile-friendly websites for your business.">آپ کے کاروبار کے لیے خوبصورت اور موبائل فرینڈلی ویب سائٹس۔</p>
-    </div>
-    <div class="card">
-      <h3 data-ur="گرافک ڈیزائن" data-en="Graphic Design">گرافک ڈیزائن</h3>
-      <p data-ur="لوگو، بینرز اور سوشل میڈیا ڈیزائن۔" data-en="Logos, banners and social media designs.">لوگو، بینرز اور سوشل میڈیا ڈیزائن۔</p>
-    </div>
-    <div class="card">
-      <h3 data-ur="ویڈیو ایڈیٹنگ" data-en="Video Editing">ویڈیو ایڈیٹنگ</h3>
-      <p data-ur="آپ کی ویڈیوز کے لیے تخلیقی ایڈیٹنگ۔" data-en="Creative editing for your videos.">آپ کی ویڈیوز کے لیے تخلیقی ایڈیٹنگ۔</p>
-    </div>
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow" data-ur="ہماری مہارت" data-en="WHAT WE DO">ہماری مہارت</span>
+   <h2 data-ur="آپ کے لیے بہترین <span class='gold'>ڈیجیٹل سروسز</span>" data-en="Powerful <span class='gold'>Digital Services</span> for You">آپ کے لیے بہترین <span class="gold">ڈیجیٹل سروسز</span></h2>
+   <p data-ur="اپنے کام کو آن لائن دنیا میں بہتر انداز سے پیش کریں۔" data-en="Present your work to the online world with confidence.">اپنے کام کو آن لائن دنیا میں بہتر انداز سے پیش کریں۔</p>
   </div>
+  <div class="services-grid">
+   <article class="service-card reveal"><div class="service-icon">⌘</div><h3 data-ur="ویب سائٹ ڈیزائن" data-en="Website Design">ویب سائٹ ڈیزائن</h3><p data-ur="موبائل فرینڈلی، خوبصورت اور جدید ویب سائٹس جو آپ کے برانڈ کو نمایاں کریں۔" data-en="Modern, mobile-friendly websites that help your brand stand out.">موبائل فرینڈلی، خوبصورت اور جدید ویب سائٹس جو آپ کے برانڈ کو نمایاں کریں۔</p></article>
+   <article class="service-card reveal"><div class="service-icon">✧</div><h3 data-ur="گرافک ڈیزائن" data-en="Graphic Design">گرافک ڈیزائن</h3><p data-ur="لوگو، بینرز اور سوشل میڈیا کے لیے تخلیقی ڈیزائن۔" data-en="Creative logos, banners and social media designs.">لوگو، بینرز اور سوشل میڈیا کے لیے تخلیقی ڈیزائن۔</p></article>
+   <article class="service-card reveal"><div class="service-icon">▶</div><h3 data-ur="ویڈیو ایڈیٹنگ" data-en="Video Editing">ویڈیو ایڈیٹنگ</h3><p data-ur="آپ کی ویڈیوز کو دلچسپ اور پروفیشنل انداز دینے کے لیے ایڈیٹنگ۔" data-en="Editing that gives your videos a polished and engaging look.">آپ کی ویڈیوز کو دلچسپ اور پروفیشنل انداز دینے کے لیے ایڈیٹنگ۔</p></article>
+   <article class="service-card reveal"><div class="service-icon">▣</div><h3 data-ur="سوشل میڈیا ڈیزائن" data-en="Social Media Design">سوشل میڈیا ڈیزائن</h3><p data-ur="سوشل میڈیا پوسٹس اور برانڈنگ کے لیے دلکش ویژولز۔" data-en="Eye-catching visuals for social media posts and branding.">سوشل میڈیا پوسٹس اور برانڈنگ کے لیے دلکش ویژولز۔</p></article>
+   <article class="service-card reveal"><div class="service-icon">✎</div><h3 data-ur="ویب سائٹ اپڈیٹس" data-en="Website Updates">ویب سائٹ اپڈیٹس</h3><p data-ur="موجودہ ویب سائٹ میں مواد، ڈیزائن اور ضروری تبدیلیوں میں مدد۔" data-en="Help with content, design and improvements to existing websites.">موجودہ ویب سائٹ میں مواد، ڈیزائن اور ضروری تبدیلیوں میں مدد۔</p></article>
+   <article class="service-card reveal"><div class="service-icon">✦</div><h3 data-ur="کسٹم ڈیجیٹل کام" data-en="Custom Digital Work">کسٹم ڈیجیٹل کام</h3><p data-ur="آپ کی ضرورت کے مطابق منفرد تخلیقی اور ڈیجیٹل حل۔" data-en="Custom creative and digital solutions based on your needs.">آپ کی ضرورت کے مطابق منفرد تخلیقی اور ڈیجیٹل حل۔</p></article>
+  </div>
+ </div>
 </section>
 
-<section class="section" id="order">
-  <h2 data-ur="ہم سے رابطہ کریں" data-en="Contact Us">ہم سے رابطہ کریں</h2>
-  <div class="order-box">
-    <form id="orderForm">
-      <label data-ur="آپ کا نام" data-en="Your Name">آپ کا نام</label>
-      <input id="customerName" required maxlength="80" placeholder="Name">
-      <label data-ur="ای میل" data-en="Email">ای میل</label>
-      <input id="customerEmail" type="email" required maxlength="120" placeholder="Email">
-      <label data-ur="آپ کو کون سی سروس چاہیے؟" data-en="Which service do you need?">آپ کو کون سی سروس چاہیے؟</label>
-      <input id="customerService" required maxlength="100" placeholder="Service">
-      <label data-ur="تفصیل" data-en="Details">تفصیل</label>
-      <textarea id="customerDetails" maxlength="1000" placeholder="Details"></textarea>
-      <button type="submit" data-ur="آرڈر بھیجیں" data-en="Send Order">آرڈر بھیجیں</button>
-    </form>
-    <p id="orderMessage" class="small"></p>
+<section class="section about" id="about">
+ <div class="container about-grid">
+  <div class="about-visual reveal"><strong>SAAD<br>WEB</strong><span>CREATIVE DIGITAL STUDIO</span></div>
+  <div class="about-copy reveal">
+   <span class="eyebrow" data-ur="ہمارا تعارف" data-en="WHO WE ARE">ہمارا تعارف</span>
+   <h2 data-ur="صرف ویب سائٹ نہیں، ایک <span class='gold'>بہتر آن لائن شناخت</span>" data-en="More Than a Website — A <span class='gold'>Digital Identity</span>">صرف ویب سائٹ نہیں، ایک <span class="gold">بہتر آن لائن شناخت</span></h2>
+   <p data-ur="Saad Web Store کا مقصد آپ کے آئیڈیاز کو ایک خوبصورت اور مؤثر ڈیجیٹل شکل دینا ہے۔ ہم سادگی، تخلیقی سوچ اور صارف کے اچھے تجربے کو اہمیت دیتے ہیں۔" data-en="Saad Web Store aims to give your ideas a beautiful and effective digital presence. We value simplicity, creativity and a great user experience.">Saad Web Store کا مقصد آپ کے آئیڈیاز کو ایک خوبصورت اور مؤثر ڈیجیٹل شکل دینا ہے۔ ہم سادگی، تخلیقی سوچ اور صارف کے اچھے تجربے کو اہمیت دیتے ہیں۔</p>
+   <div class="about-points">
+    <div class="about-point" data-ur="موبائل فرینڈلی ڈیزائن" data-en="Mobile-friendly design">موبائل فرینڈلی ڈیزائن</div>
+    <div class="about-point" data-ur="جدید اور صاف ستھرا انداز" data-en="Clean modern style">جدید اور صاف ستھرا انداز</div>
+    <div class="about-point" data-ur="آپ کی ضرورت کے مطابق کام" data-en="Work built around your needs">آپ کی ضرورت کے مطابق کام</div>
+    <div class="about-point" data-ur="آسان رابطہ اور رہنمائی" data-en="Easy contact and guidance">آسان رابطہ اور رہنمائی</div>
+   </div>
+   <br><a href="#contact" class="btn" data-ur="ہم سے رابطہ کریں" data-en="Contact Us">ہم سے رابطہ کریں</a>
   </div>
+ </div>
+</section>
+
+<section class="section" id="portfolio">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow" data-ur="تخلیقی کام" data-en="OUR CREATIVE SPACE">تخلیقی کام</span>
+   <h2 data-ur="ہمارا <span class='gold'>پورٹ فولیو</span>" data-en="Our <span class='gold'>Portfolio</span>">ہمارا <span class="gold">پورٹ فولیو</span></h2>
+   <p data-ur="یہ نمونہ ڈیزائن کیٹیگریز ہیں؛ اصل پروجیکٹس شامل ہونے پر یہاں دکھائے جا سکتے ہیں۔" data-en="These are sample design categories. Your real projects can be showcased here.">یہ نمونہ ڈیزائن کیٹیگریز ہیں؛ اصل پروجیکٹس شامل ہونے پر یہاں دکھائے جا سکتے ہیں۔</p>
+  </div>
+  <div class="portfolio-grid">
+   <article class="portfolio-card reveal"><div class="portfolio-art">⌘</div><div class="portfolio-info"><h3 data-ur="بزنس ویب سائٹ" data-en="Business Website">بزنس ویب سائٹ</h3><p data-ur="جدید ویب سائٹ ڈیزائن کا نمونہ" data-en="A sample modern website concept">جدید ویب سائٹ ڈیزائن کا نمونہ</p></div></article>
+   <article class="portfolio-card reveal"><div class="portfolio-art">✧</div><div class="portfolio-info"><h3 data-ur="برانڈنگ ڈیزائن" data-en="Branding Design">برانڈنگ ڈیزائن</h3><p data-ur="برانڈ اور سوشل میڈیا ڈیزائن کا نمونہ" data-en="A sample brand and social design concept">برانڈ اور سوشل میڈیا ڈیزائن کا نمونہ</p></div></article>
+   <article class="portfolio-card reveal"><div class="portfolio-art">▶</div><div class="portfolio-info"><h3 data-ur="ویڈیو کریئیٹو" data-en="Video Creative">ویڈیو کریئیٹو</h3><p data-ur="ویڈیو اور ڈیجیٹل مواد کا نمونہ" data-en="A sample video and digital content concept">ویڈیو اور ڈیجیٹل مواد کا نمونہ</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow" data-ur="کام کرنے کا طریقہ" data-en="HOW IT WORKS">کام کرنے کا طریقہ</span>
+   <h2 data-ur="آئیڈیا سے تکمیل تک <span class='gold'>چار آسان مراحل</span>" data-en="From Idea to Delivery in <span class='gold'>Four Simple Steps</span>">آئیڈیا سے تکمیل تک <span class="gold">چار آسان مراحل</span></h2>
+  </div>
+  <div class="process-grid">
+   <div class="process-card reveal"><div class="process-num">01</div><h3 data-ur="رابطہ کریں" data-en="Get in Touch">رابطہ کریں</h3><p data-ur="اپنی ضرورت بتائیں۔" data-en="Tell us what you need.">اپنی ضرورت بتائیں۔</p></div>
+   <div class="process-card reveal"><div class="process-num">02</div><h3 data-ur="منصوبہ بنائیں" data-en="Plan">منصوبہ بنائیں</h3><p data-ur="کام کی تفصیل طے کریں۔" data-en="Discuss the project details.">کام کی تفصیل طے کریں۔</p></div>
+   <div class="process-card reveal"><div class="process-num">03</div><h3 data-ur="تخلیق کریں" data-en="Create">تخلیق کریں</h3><p data-ur="آپ کے پروجیکٹ پر کام کریں۔" data-en="Work on your project.">آپ کے پروجیکٹ پر کام کریں۔</p></div>
+   <div class="process-card reveal"><div class="process-num">04</div><h3 data-ur="حوالے کریں" data-en="Deliver">حوالے کریں</h3><p data-ur="تیار کام آپ کو دیں۔" data-en="Share the completed work.">تیار کام آپ کو دیں۔</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section contact" id="contact">
+ <div class="container">
+  <div class="section-heading reveal">
+   <span class="eyebrow" data-ur="بات شروع کریں" data-en="LET'S TALK">بات شروع کریں</span>
+   <h2 data-ur="اپنا آئیڈیا <span class='gold'>ہمیں بتائیں</span>" data-en="Tell Us About Your <span class='gold'>Project</span>">اپنا آئیڈیا <span class="gold">ہمیں بتائیں</span></h2>
+   <p data-ur="فارم بھیجیں؛ آپ کا پیغام ہمارے ریکارڈ میں محفوظ ہوگا اور WhatsApp پر بھی کھلے گا۔" data-en="Submit the form. Your message will be saved and opened in WhatsApp too.">فارم بھیجیں؛ آپ کا پیغام ہمارے ریکارڈ میں محفوظ ہوگا اور WhatsApp پر بھی کھلے گا۔</p>
+  </div>
+  <div class="contact-grid">
+   <div class="contact-info reveal">
+    <h3 data-ur="آئیے مل کر کچھ اچھا بناتے ہیں۔" data-en="Let's build something great together.">آئیے مل کر کچھ اچھا بناتے ہیں۔</h3>
+    <p data-ur="اپنے پروجیکٹ، سوال یا مشورے کے بارے میں ہمیں پیغام بھیجیں۔" data-en="Send us a message about your project, question or idea.">اپنے پروجیکٹ، سوال یا مشورے کے بارے میں ہمیں پیغام بھیجیں۔</p>
+    <div class="contact-detail"><span>✉</span><span data-ur="فارم کے ذریعے پیغام بھیجیں" data-en="Send a message using the form">فارم کے ذریعے پیغام بھیجیں</span></div>
+    <div class="contact-detail"><span>◉</span><span>WhatsApp: +92 307 4958500</span></div>
+    <div class="contact-detail"><span>◷</span><span data-ur="جواب کے لیے کچھ وقت درکار ہو سکتا ہے۔" data-en="A response may take some time.">جواب کے لیے کچھ وقت درکار ہو سکتا ہے۔</span></div>
+   </div>
+
+   <form class="contact-form reveal" id="contactForm">
+    <h3 data-ur="پیغام بھیجیں" data-en="Send a Message">پیغام بھیجیں</h3>
+    <p data-ur="تمام ضروری خانے پُر کریں۔" data-en="Please complete the required fields.">تمام ضروری خانے پُر کریں۔</p>
+    <div class="form-grid">
+     <div class="field"><label for="customerName" data-ur="آپ کا نام *" data-en="Your Name *">آپ کا نام *</label><input id="customerName" name="name" required maxlength="80" autocomplete="name" placeholder="Your name"></div>
+     <div class="field"><label for="customerEmail" data-ur="ای میل *" data-en="Email *">ای میل *</label><input id="customerEmail" name="email" type="email" required maxlength="120" autocomplete="email" placeholder="name@example.com"></div>
+     <div class="field full"><label for="customerService" data-ur="سروس منتخب کریں *" data-en="Choose a Service *">سروس منتخب کریں *</label>
+      <select id="customerService" name="service" required>
+       <option value="">Select a service</option>
+       <option>Website Design</option><option>Graphic Design</option><option>Video Editing</option><option>Social Media Design</option><option>Website Updates</option><option>Other</option>
+      </select>
+     </div>
+     <div class="field full"><label for="customerDetails" data-ur="اپنا پیغام لکھیں *" data-en="Your Message *">اپنا پیغام لکھیں *</label><textarea id="customerDetails" name="details" required maxlength="1500" placeholder="Tell us about your project..."></textarea></div>
+    </div>
+    <button class="btn submit-btn" id="submitBtn" type="submit" data-ur="پیغام محفوظ کریں اور WhatsApp کھولیں →" data-en="Save Message & Open WhatsApp →">پیغام محفوظ کریں اور WhatsApp کھولیں →</button>
+    <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    <div class="privacy-note" data-ur="آپ کی فراہم کردہ معلومات صرف آپ کے پیغام کا جواب دینے کے لیے استعمال ہوں گی۔" data-en="Your information is used only to respond to your message.">آپ کی فراہم کردہ معلومات صرف آپ کے پیغام کا جواب دینے کے لیے استعمال ہوں گی۔</div>
+   </form>
+  </div>
+ </div>
 </section>
 </main>
 
 <footer>
-  <p>© 2026 Saad Web Store. All rights reserved.</p>
-  <button id="adminOpen" type="button">Admin</button>
+ <div class="container">
+  <div class="footer-main">
+   <div><a class="brand" href="#home"><span class="brand-mark">S</span><span>Saad <span class="gold">Web Store</span></span></a><p data-ur="آپ کے آئیڈیاز کے لیے تخلیقی اور جدید ڈیجیٹل سلوشنز۔" data-en="Creative and modern digital solutions for your ideas.">آپ کے آئیڈیاز کے لیے تخلیقی اور جدید ڈیجیٹل سلوشنز۔</p></div>
+   <div class="footer-links">
+    <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
+    <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
+    <a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
+    <a href="#" id="adminOpen">Admin</a>
+   </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Saad Web Store. All rights reserved.</div>
+ </div>
 </footer>
 
-<!-- Admin Login Modal -->
-<div class="modal" id="adminModal">
-  <div class="modal-content">
-    <button class="close" id="closeAdmin" type="button">Close</button>
-    <h2>Admin Login</h2>
-    <form id="loginForm">
-      <label>Email</label>
-      <input id="adminEmail" type="email" required autocomplete="username">
-      <label>Password</label>
-      <input id="adminPassword" type="password" required autocomplete="current-password">
-      <button type="submit">Login</button>
-    </form>
-    <p id="loginMessage" class="small"></p>
+<a class="whatsapp-float" href="https://wa.me/923074958500" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
 
-    <div id="adminPanel">
-      <h2>Admin Dashboard</h2>
-      <div class="stats">
-        <div class="stat">Total Visits<strong id="visitCount">0</strong></div>
-        <div class="stat">Total Orders<strong id="orderCount">0</strong></div>
-      </div>
-      <h3>Recent Orders</h3>
-      <div id="ordersList">No orders loaded.</div>
-      <br>
-      <button id="logoutBtn" type="button">Logout</button>
-    </div>
+<!-- Admin Login and Dashboard -->
+<div class="admin-modal" id="adminModal">
+ <div class="admin-box">
+  <div class="admin-top"><h2>Saad Web Store Admin</h2><button class="close-btn" id="closeAdmin" type="button">✕ Close</button></div>
+  <form id="adminLoginForm">
+   <label for="adminEmail">Admin Email</label>
+   <input id="adminEmail" type="email" required autocomplete="username">
+   <label for="adminPassword">Password</label>
+   <input id="adminPassword" type="password" required autocomplete="current-password">
+   <button class="btn" type="submit">Secure Login</button>
+  </form>
+  <div class="admin-message" id="adminMessage" role="status"></div>
+  <div id="adminPanel">
+   <div class="admin-stats">
+    <div class="admin-stat">Total visits<strong id="visitCount">—</strong></div>
+    <div class="admin-stat">Messages<strong id="messageCount">—</strong></div>
+   </div>
+   <h3>Customer Messages</h3>
+   <div class="admin-tools"><button id="refreshDashboard" type="button">Refresh</button><button class="logout" id="logoutBtn" type="button">Logout</button></div>
+   <div id="messagesList" class="muted">Loading messages...</div>
   </div>
+ </div>
 </div>
 
-<!-- Firebase -->
+<!-- Firebase SDK -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 
 <script>
-/* Firebase configuration */
+"use strict";
+
+/* Firebase project configuration */
 const firebaseConfig = {
-  apiKey: "AIzaSyDLVq6_nF4sjuprP4N8lk3U8MkxD-YZPYo",
-  authDomain: "saad-web-store.firebaseapp.com",
-  projectId: "saad-web-store",
-  storageBucket: "saad-web-store.firebasestorage.app",
-  messagingSenderId: "586567980565",
-  appId: "1:586567980565:web:af4715e7f7a7f88658601c"
+ apiKey: "AIzaSyDLVq6_nF4sjuprP4N8lk3U8MkxD-YZPYo",
+ authDomain: "saad-web-store.firebaseapp.com",
+ projectId: "saad-web-store",
+ storageBucket: "saad-web-store.firebasestorage.app",
+ messagingSenderId: "586567980565",
+ appId: "1:586567980565:web:af4715e7f7a7f88658601c"
 };
 
-firebase.initializeApp(firebaseConfig);
-const auth = firebase.auth();
-const db = firebase.firestore();
-
-/* Your Firebase admin user UID */
+/* Authorized admin account UID */
 const ADMIN_UID = "LmLUNgTiaVSzvvJAyBJvsWTlQx63";
+const WHATSAPP_NUMBER = "923074958500";
 
 const $ = id => document.getElementById(id);
+let currentLanguage = localStorage.getItem("saadLanguage") || "ur";
+let firebaseReady = false;
+let auth = null;
+let db = null;
+
+try {
+ if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+ auth = firebase.auth();
+ db = firebase.firestore();
+ firebaseReady = true;
+} catch (error) {
+ console.error("Firebase initialization error:", error);
+}
 
 /* Language switch */
-let currentLanguage = localStorage.getItem("saadLanguage") || "ur";
-
 function setLanguage(lang){
-  currentLanguage = lang;
-  localStorage.setItem("saadLanguage", lang);
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+ currentLanguage = lang;
+ localStorage.setItem("saadLanguage", lang);
+ document.documentElement.lang = lang;
+ document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
 
-  document.querySelectorAll("[data-ur][data-en]").forEach(el => {
-    el.textContent = el.dataset[lang];
-  });
+ document.querySelectorAll("[data-ur][data-en]").forEach(el => {
+  el.innerHTML = el.dataset[lang];
+ });
 
-  $("languageBtn").textContent = lang === "ur" ? "English" : "اردو";
-  $("customerName").placeholder = lang === "ur" ? "اپنا نام لکھیں" : "Enter your name";
-  $("customerEmail").placeholder = lang === "ur" ? "اپنی ای میل لکھیں" : "Enter your email";
-  $("customerService").placeholder = lang === "ur" ? "سروس کا نام" : "Service name";
-  $("customerDetails").placeholder = lang === "ur" ? "مزید تفصیل" : "More details";
+ $("languageBtn").textContent = lang === "ur" ? "English" : "اردو";
+ $("customerName").placeholder = lang === "ur" ? "اپنا نام لکھیں" : "Your name";
+ $("customerEmail").placeholder = lang === "ur" ? "آپ کی ای میل" : "Your email";
+ $("customerDetails").placeholder = lang === "ur" ? "اپنا پیغام یہاں لکھیں..." : "Write your message here...";
 }
 $("languageBtn").addEventListener("click", () => {
-  setLanguage(currentLanguage === "ur" ? "en" : "ur");
+ setLanguage(currentLanguage === "ur" ? "en" : "ur");
 });
 setLanguage(currentLanguage);
 
-/* Hide header on scroll down, show on scroll up */
-let lastScroll = window.scrollY;
+/* Mobile menu */
+$("menuToggle").addEventListener("click", () => {
+ $("navLinks").classList.toggle("open");
+});
+document.querySelectorAll("#navLinks a").forEach(link => {
+ link.addEventListener("click", () => $("navLinks").classList.remove("open"));
+});
+
+/* Header hides when scrolling down and returns when scrolling up */
+let lastScrollY = window.scrollY;
 window.addEventListener("scroll", () => {
-  const now = window.scrollY;
-  if (now > lastScroll && now > 130) {
-    $("mainHeader").classList.add("hide");
-  } else {
-    $("mainHeader").classList.remove("hide");
-  }
-  lastScroll = now;
+ const currentY = window.scrollY;
+ if (currentY > lastScrollY + 5 && currentY > 120) {
+  $("mainHeader").classList.add("hide");
+ } else if (currentY < lastScrollY - 5 || currentY < 60) {
+  $("mainHeader").classList.remove("hide");
+ }
+ lastScrollY = currentY;
 }, {passive:true});
 
-/* Admin modal */
-$("adminOpen").addEventListener("click", () => {
-  $("adminModal").style.display = "block";
-});
-$("closeAdmin").addEventListener("click", () => {
-  $("adminModal").style.display = "none";
-});
-$("adminModal").addEventListener("click", e => {
-  if (e.target === $("adminModal")) $("adminModal").style.display = "none";
-});
+/* Reveal animations */
+if ("IntersectionObserver" in window) {
+ const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+   if (entry.isIntersecting) {
+    entry.target.classList.add("visible");
+    observer.unobserve(entry.target);
+   }
+  });
+ }, {threshold:.12});
+ document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+} else {
+ document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
+}
 
-/* Record one visit per browser session */
+/* Footer year */
+$("year").textContent = new Date().getFullYear();
+
+/* Visit tracking: once per browser session */
 async function recordVisit(){
-  if (sessionStorage.getItem("saadVisitRecorded")) return;
-  try {
-    await db.collection("visits").add({
-      createdAt: firebase.firestore.FieldValue.serverTimestamp()
-    });
-    sessionStorage.setItem("saadVisitRecorded", "yes");
-  } catch(error) {
-    console.log("Visit tracking:", error.message);
-  }
+ if (!firebaseReady || sessionStorage.getItem("saadVisitRecorded")) return;
+ try {
+  await db.collection("visits").add({
+   createdAt: firebase.firestore.FieldValue.serverTimestamp()
+  });
+  sessionStorage.setItem("saadVisitRecorded","yes");
+ } catch(error) {
+  console.warn("Visit could not be recorded:",error.message);
+ }
 }
 recordVisit();
 
-/* Customer order form */
-$("orderForm").addEventListener("submit", async e => {
-  e.preventDefault();
-  const message = $("orderMessage");
-  message.textContent = "Sending...";
+/* Contact form: save to Firestore, then open WhatsApp */
+$("contactForm").addEventListener("submit", async event => {
+ event.preventDefault();
 
-  try {
-    await db.collection("orders").add({
-      name: $("customerName").value.trim(),
-      email: $("customerEmail").value.trim(),
-      service: $("customerService").value.trim(),
-      details: $("customerDetails").value.trim(),
-      createdAt: firebase.firestore.FieldValue.serverTimestamp()
-    });
+ if (!firebaseReady) {
+  $("formStatus").textContent = "The message service is temporarily unavailable. Please use the WhatsApp button.";
+  return;
+ }
 
-    message.textContent = "Your order has been submitted successfully.";
-    $("orderForm").reset();
-  } catch(error) {
-    console.error(error);
-    message.textContent = "Could not send order. Please try again later.";
-  }
+ const name = $("customerName").value.trim();
+ const email = $("customerEmail").value.trim();
+ const service = $("customerService").value;
+ const details = $("customerDetails").value.trim();
+
+ if (!name || !email || !service || !details) {
+  $("formStatus").textContent = "Please complete all required fields.";
+  return;
+ }
+
+ const button = $("submitBtn");
+ button.disabled = true;
+ button.style.opacity = ".6";
+ $("formStatus").textContent = "Saving your message...";
+
+ const whatsappText =
+  "Hello Saad Web Store!%0A" +
+  "Name: " + encodeURIComponent(name) + "%0A" +
+  "Email: " + encodeURIComponent(email) + "%0A" +
+  "Service: " + encodeURIComponent(service) + "%0A" +
+  "Message: " + encodeURIComponent(details);
+
+ const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + whatsappText;
+
+ try {
+  await db.collection("orders").add({
+   name:name,
+   email:email,
+   service:service,
+   details:details,
+   createdAt:firebase.firestore.FieldValue.serverTimestamp()
+  });
+
+  $("formStatus").textContent = "Message saved successfully. Opening WhatsApp...";
+  $("contactForm").reset();
+
+  /* Same-tab navigation avoids most mobile popup blockers.
+     Customer must press Send inside WhatsApp. */
+  window.location.href = whatsappURL;
+
+ } catch(error) {
+  console.error("Message save failed:",error);
+  $("formStatus").innerHTML =
+   "Message could not be saved. You can still send it on " +
+   '<a href="' + whatsappURL + '" target="_blank" rel="noopener">WhatsApp</a>. ' +
+   "Please check the internet connection or Firebase Rules.";
+ } finally {
+  button.disabled = false;
+  button.style.opacity = "1";
+ }
 });
 
-/* Admin authentication */
-$("loginForm").addEventListener("submit", async e => {
-  e.preventDefault();
-  $("loginMessage").textContent = "Checking login...";
-
-  try {
-    const result = await auth.signInWithEmailAndPassword(
-      $("adminEmail").value.trim(),
-      $("adminPassword").value
-    );
-
-    if (result.user.uid !== ADMIN_UID) {
-      await auth.signOut();
-      $("loginMessage").textContent = "This account is not authorized as admin.";
-      return;
-    }
-
-    $("loginMessage").textContent = "Login successful.";
-    $("loginForm").style.display = "none";
-    $("adminPanel").style.display = "block";
-    await loadDashboard();
-
-  } catch(error) {
-    $("loginMessage").textContent = "Login failed: " + error.message;
-  }
+/* Admin modal */
+$("adminOpen").addEventListener("click", event => {
+ event.preventDefault();
+ $("adminModal").style.display = "block";
+});
+$("closeAdmin").addEventListener("click", () => {
+ $("adminModal").style.display = "none";
+});
+$("adminModal").addEventListener("click", event => {
+ if (event.target === $("adminModal")) $("adminModal").style.display = "none";
 });
 
-/* Load dashboard data */
+/* Admin sign-in */
+$("adminLoginForm").addEventListener("submit", async event => {
+ event.preventDefault();
+ if (!firebaseReady) {
+  $("adminMessage").textContent = "Firebase is not available.";
+  return;
+ }
+
+ $("adminMessage").textContent = "Checking account...";
+ try {
+  const result = await auth.signInWithEmailAndPassword(
+   $("adminEmail").value.trim(),
+   $("adminPassword").value
+  );
+
+  if (result.user.uid !== ADMIN_UID) {
+   await auth.signOut();
+   $("adminMessage").textContent = "This account is not authorized.";
+   return;
+  }
+
+  $("adminMessage").textContent = "Secure login successful.";
+  $("adminLoginForm").style.display = "none";
+  $("adminPanel").style.display = "block";
+  await loadDashboard();
+
+ } catch(error) {
+  console.error(error);
+  $("adminMessage").textContent = "Login error: " + error.message;
+ }
+});
+
+/* Dashboard data */
 async function loadDashboard(){
-  try {
-    const visits = await db.collection("visits").get();
-    const orders = await db.collection("orders").orderBy("createdAt","desc").limit(30).get();
+ if (!auth.currentUser || auth.currentUser.uid !== ADMIN_UID) return;
 
-    $("visitCount").textContent = visits.size;
-    $("orderCount").textContent = orders.size;
+ $("messagesList").textContent = "Loading messages...";
+ try {
+  const [visitsSnapshot, ordersSnapshot] = await Promise.all([
+   db.collection("visits").get(),
+   db.collection("orders").orderBy("createdAt","desc").limit(50).get()
+  ]);
 
-    const list = $("ordersList");
-    list.innerHTML = "";
+  $("visitCount").textContent = visitsSnapshot.size;
+  $("messageCount").textContent = ordersSnapshot.size;
+  const list = $("messagesList");
+  list.innerHTML = "";
 
-    if (orders.empty) {
-      list.textContent = "No orders yet.";
-      return;
-    }
-
-    orders.forEach(doc => {
-      const data = doc.data();
-      const item = document.createElement("div");
-      item.className = "card";
-      item.style.marginBottom = "12px";
-
-      const heading = document.createElement("h3");
-      heading.textContent = data.name || "Customer";
-
-      const details = document.createElement("p");
-      details.textContent =
-        "Email: " + (data.email || "") +
-        " | Service: " + (data.service || "") +
-        " | Details: " + (data.details || "");
-
-      item.appendChild(heading);
-      item.appendChild(details);
-      list.appendChild(item);
-    });
-
-  } catch(error) {
-    console.error(error);
-    $("ordersList").textContent = "Could not load dashboard data. Check Firestore rules.";
+  if (ordersSnapshot.empty) {
+   list.textContent = "No customer messages yet.";
+   return;
   }
+
+  ordersSnapshot.forEach(doc => {
+   const data = doc.data();
+   const card = document.createElement("div");
+   card.className = "order-entry";
+
+   const title = document.createElement("h4");
+   title.textContent = data.name || "Customer";
+
+   const email = document.createElement("p");
+   email.textContent = "Email: " + (data.email || "");
+
+   const service = document.createElement("p");
+   service.textContent = "Service: " + (data.service || "");
+
+   const message = document.createElement("p");
+   message.textContent = "Message: " + (data.details || "");
+
+   card.append(title,email,service,message);
+   list.appendChild(card);
+  });
+
+ } catch(error) {
+  console.error("Dashboard error:",error);
+  $("messagesList").textContent =
+   "Could not load messages. Please check that the Firestore Rules from the setup instructions are published.";
+ }
 }
 
-/* Keep admin panel closed after logout */
+$("refreshDashboard").addEventListener("click", loadDashboard);
+
+/* Admin logout */
 $("logoutBtn").addEventListener("click", async () => {
-  await auth.signOut();
-  $("adminPanel").style.display = "none";
-  $("loginForm").style.display = "block";
-  $("loginForm").reset();
-  $("loginMessage").textContent = "You have logged out.";
+ try { await auth.signOut(); } catch(error) { console.error(error); }
+ $("adminPanel").style.display = "none";
+ $("adminLoginForm").style.display = "block";
+ $("adminLoginForm").reset();
+ $("adminMessage").textContent = "You have logged out.";
 });
 </script>
 </body>
