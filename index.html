@@ -4,18 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Saad Web Store | Professional Website Design</title>
-<meta name="description" content="Saad Web Store provides professional, responsive and modern website design services. Explore website demos and order your website.">
-<meta name="keywords" content="Saad Web Store, website design, web development, online store, portfolio website">
-<meta name="author" content="Saad Web Store">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://talibhussain958500-oss.github.io/Saad_web_store/">
-
-<meta property="og:title" content="Saad Web Store">
-<meta property="og:description" content="Professional websites for your business and ideas.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://talibhussain958500-oss.github.io/Saad_web_store/">
+<meta name="description" content="Saad Web Store - Websites, digital services and creative solutions.">
+<meta name="google-site-verification" content="">
+<title>Saad Web Store</title>
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEBPQSHNLH"></script>
@@ -27,403 +18,324 @@ gtag('config', 'G-FEBPQSHNLH');
 </script>
 
 <style>
-:root{
- --bg:#08111f;--panel:#101d30;--panel2:#14243b;
- --text:#f5f7fb;--muted:#aab8ca;--gold:#e8b94f;
- --blue:#4b91ff;--border:#263b57;
-}
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{
- margin:0;background:var(--bg);color:var(--text);
- font-family:Arial,"Noto Nastaliq Urdu",sans-serif;line-height:1.8;
-}
-a{color:inherit;text-decoration:none}
-button,input,textarea,select{font:inherit}
-button{cursor:pointer}
-.container{width:min(1120px,92%);margin:auto}
-header{
- position:fixed;top:0;left:0;width:100%;z-index:1000;
- background:rgba(8,17,31,.96);border-bottom:1px solid var(--border);
- transition:transform .3s;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#172033;line-height:1.7}
+header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:#101d35;color:white;padding:13px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:transform .3s}
 header.hide{transform:translateY(-110%)}
-.nav{
- display:flex;align-items:center;justify-content:space-between;
- gap:15px;padding:13px 0;flex-wrap:wrap;
-}
-.logo{font-size:23px;font-weight:bold;color:var(--gold)}
-.navlinks{display:flex;gap:17px;flex-wrap:wrap;font-size:14px}
-.navlinks a:hover{color:var(--gold)}
-.lang-btn,.btn{
- border:0;border-radius:9px;padding:10px 17px;
- background:var(--gold);color:#111;font-weight:bold;
-}
-.btn.secondary{background:var(--blue);color:white}
-.btn.outline{background:transparent;color:var(--text);border:1px solid var(--border)}
-.hero{
- min-height:620px;display:flex;align-items:center;text-align:center;
- padding:145px 0 75px;
- background:radial-gradient(ellipse at top,#18365b 0%,#08111f 65%);
-}
-.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.3;margin:10px 0}
-.hero p{color:var(--muted);font-size:18px;max-width:700px;margin:15px auto 25px}
-.gold{color:var(--gold)}
-section{padding:75px 0}
-.section-title{text-align:center;margin-bottom:35px}
-.section-title h2{font-size:32px;margin:0}
-.section-title p{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{
- background:var(--panel);border:1px solid var(--border);
- border-radius:16px;padding:23px;transition:.25s;
-}
-.card:hover{transform:translateY(-5px);border-color:var(--gold)}
-.card .emoji{font-size:36px}
-.card h3{margin:8px 0}
-.card p{color:var(--muted);font-size:14px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
-.stat{text-align:center;background:var(--panel);padding:22px;border-radius:13px}
-.stat strong{display:block;font-size:30px;color:var(--gold)}
-.muted{color:var(--muted)}
-.searchbar{
- width:100%;padding:13px;border-radius:9px;border:1px solid var(--border);
- background:var(--panel);color:white;margin-bottom:22px;
-}
-form{display:grid;gap:13px}
-input,textarea,select{
- width:100%;padding:13px;border-radius:9px;
- border:1px solid var(--border);background:#0b1728;color:white;
-}
-textarea{min-height:120px;resize:vertical}
-.form-card{max-width:650px;margin:auto}
-footer{background:#050b14;border-top:1px solid var(--border);padding:30px 0;text-align:center}
-footer a{color:var(--gold);margin:0 8px}
-.ad-box{
- border:1px dashed #536780;padding:25px;text-align:center;
- color:var(--muted);border-radius:12px;margin:25px 0;
-}
-.modal{
- display:none;position:fixed;inset:0;z-index:2000;
- background:rgba(0,0,0,.82);overflow:auto;padding:25px 12px;
-}
-.modal-box{
- background:var(--panel);border:1px solid var(--border);
- border-radius:15px;padding:25px;width:min(700px,100%);
- margin:35px auto;
-}
-.modal-box h2{margin-top:0}
-.close{float:left;background:#293b52;color:white;border:0;border-radius:7px;padding:5px 12px}
-.table-wrap{overflow-x:auto}
-table{width:100%;border-collapse:collapse;min-width:450px}
-th,td{padding:10px;border-bottom:1px solid var(--border);text-align:right;font-size:13px}
-.notice{padding:12px;background:#172b43;border-radius:9px;color:var(--muted)}
-.hidden{display:none!important}
-@media(max-width:650px){
- .nav{justify-content:center}
- .navlinks{justify-content:center;gap:12px}
- .hero{min-height:560px}
- section{padding:55px 0}
+.logo{font-size:21px;font-weight:bold;color:#65d6ff}
+nav{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:8px;padding:10px 16px;background:#087cf0;color:white;cursor:pointer;font-size:14px}
+button:hover,.btn:hover{opacity:.88}
+#languageBtn{background:#16a085}
+main{padding-top:85px}
+.hero{padding:75px 7%;text-align:center;background:linear-gradient(135deg,#10213f,#075b9e);color:white}
+.hero h1{font-size:36px;margin-bottom:12px}
+.hero p{max-width:650px;margin:0 auto 22px}
+.section{padding:45px 6%;text-align:center}
+.section h2{font-size:27px;margin-bottom:22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;text-align:center}
+.card{background:white;padding:24px;border-radius:13px;box-shadow:0 4px 18px #152b4512}
+.card h3{margin-bottom:10px;color:#075b9e}
+.card p{font-size:14px;color:#536174}
+.order-box{max-width:550px;margin:auto;background:white;padding:25px;border-radius:13px;box-shadow:0 4px 18px #152b4512}
+input,textarea{width:100%;padding:12px;margin:8px 0 14px;border:1px solid #ccd5e1;border-radius:8px;font-size:15px}
+textarea{min-height:100px;resize:vertical}
+label{display:block;text-align:start;font-size:14px}
+footer{background:#101d35;color:white;text-align:center;padding:25px}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:2000;padding:18px;overflow:auto}
+.modal-content{background:white;color:#172033;max-width:550px;margin:7vh auto;padding:25px;border-radius:13px;position:relative}
+.close{float:left;background:#e74c3c}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:20px 0}
+.stat{background:#eef5ff;padding:18px;border-radius:10px;text-align:center}
+.stat strong{display:block;font-size:25px;color:#075b9e}
+#adminPanel{display:none}
+.small{font-size:13px;color:#687589}
+@media(max-width:600px){
+ header{padding:10px 3%;flex-wrap:wrap}
+ nav{gap:9px}
+ nav a{font-size:12px}
+ .hero h1{font-size:28px}
+ main{padding-top:110px}
 }
 </style>
 </head>
 
 <body>
-
 <header id="mainHeader">
- <div class="container nav">
-  <a class="logo" href="#home">Saad Web Store</a>
-  <nav class="navlinks">
-   <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
-   <a href="#about" data-ur="ہمارے بارے میں" data-en="About">ہمارے بارے میں</a>
-   <a href="#demos" data-ur="ڈیمو ویب سائٹس" data-en="Demo Websites">ڈیمو ویب سائٹس</a>
-   <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
-   <a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
+  <div class="logo">Saad Web Store</div>
+  <nav>
+    <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
+    <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
+    <a href="#order" data-ur="آرڈر" data-en="Order">آرڈر</a>
+    <button id="languageBtn" type="button">English</button>
   </nav>
-  <button class="lang-btn" id="languageBtn">English</button>
- </div>
 </header>
 
 <main>
 <section class="hero" id="home">
- <div class="container">
-  <p class="gold" data-ur="آپ کے خواب، ہماری ویب ڈیزائننگ" data-en="Your ideas, our web design">آپ کے خواب، ہماری ویب ڈیزائننگ</p>
-  <h1 data-ur="خوش آمدید <span class='gold'>Saad Web Store</span> میں" data-en="Welcome to <span class='gold'>Saad Web Store</span>">خوش آمدید <span class="gold">Saad Web Store</span> میں</h1>
-  <p data-ur="اپنے کاروبار، برانڈ یا ذاتی کام کے لیے جدید اور موبائل فرینڈلی ویب سائٹ حاصل کریں۔" data-en="Get a modern, mobile-friendly website for your business, brand or personal project.">اپنے کاروبار، برانڈ یا ذاتی کام کے لیے جدید اور موبائل فرینڈلی ویب سائٹ حاصل کریں۔</p>
-  <a href="#demos" class="btn" data-ur="ڈیمو دیکھیں" data-en="Explore Demos">ڈیمو دیکھیں</a>
-  <a href="#contact" class="btn secondary" data-ur="ویب سائٹ بنوائیں" data-en="Order a Website">ویب سائٹ بنوائیں</a>
- </div>
+  <h1 data-ur="Saad Web Store میں خوش آمدید" data-en="Welcome to Saad Web Store">Saad Web Store میں خوش آمدید</h1>
+  <p data-ur="ہم آپ کے لیے جدید ویب سائٹس اور ڈیجیٹل سلوشنز پیش کرتے ہیں۔" data-en="We provide modern websites and digital solutions for your needs.">ہم آپ کے لیے جدید ویب سائٹس اور ڈیجیٹل سلوشنز پیش کرتے ہیں۔</p>
+  <a class="btn" href="#services" data-ur="سروسز دیکھیں" data-en="Explore Services">سروسز دیکھیں</a>
 </section>
 
-<section>
- <div class="container">
-  <div class="stats">
-   <div class="stat"><strong>24/7</strong><span data-ur="آن لائن رسائی" data-en="Online Access">آن لائن رسائی</span></div>
-   <div class="stat"><strong>100%</strong><span data-ur="موبائل فرینڈلی ڈیزائن" data-en="Mobile Friendly Design">موبائل فرینڈلی ڈیزائن</span></div>
-   <div class="stat"><strong>6+</strong><span data-ur="ڈیمو کیٹیگریز" data-en="Demo Categories">ڈیمو کیٹیگریز</span></div>
+<section class="section" id="services">
+  <h2 data-ur="ہماری سروسز" data-en="Our Services">ہماری سروسز</h2>
+  <div class="cards">
+    <div class="card">
+      <h3 data-ur="ویب سائٹ ڈیزائن" data-en="Website Design">ویب سائٹ ڈیزائن</h3>
+      <p data-ur="آپ کے کاروبار کے لیے خوبصورت اور موبائل فرینڈلی ویب سائٹس۔" data-en="Beautiful and mobile-friendly websites for your business.">آپ کے کاروبار کے لیے خوبصورت اور موبائل فرینڈلی ویب سائٹس۔</p>
+    </div>
+    <div class="card">
+      <h3 data-ur="گرافک ڈیزائن" data-en="Graphic Design">گرافک ڈیزائن</h3>
+      <p data-ur="لوگو، بینرز اور سوشل میڈیا ڈیزائن۔" data-en="Logos, banners and social media designs.">لوگو، بینرز اور سوشل میڈیا ڈیزائن۔</p>
+    </div>
+    <div class="card">
+      <h3 data-ur="ویڈیو ایڈیٹنگ" data-en="Video Editing">ویڈیو ایڈیٹنگ</h3>
+      <p data-ur="آپ کی ویڈیوز کے لیے تخلیقی ایڈیٹنگ۔" data-en="Creative editing for your videos.">آپ کی ویڈیوز کے لیے تخلیقی ایڈیٹنگ۔</p>
+    </div>
   </div>
- </div>
 </section>
 
-<section id="about">
- <div class="container">
-  <div class="section-title">
-   <h2 data-ur="ہمارے بارے میں" data-en="About Us">ہمارے بارے میں</h2>
-   <p data-ur="ہم آپ کے آئیڈیاز کو ویب سائٹ میں بدلنے میں مدد کرتے ہیں۔" data-en="We help turn your ideas into websites.">ہم آپ کے آئیڈیاز کو ویب سائٹ میں بدلنے میں مدد کرتے ہیں۔</p>
+<section class="section" id="order">
+  <h2 data-ur="ہم سے رابطہ کریں" data-en="Contact Us">ہم سے رابطہ کریں</h2>
+  <div class="order-box">
+    <form id="orderForm">
+      <label data-ur="آپ کا نام" data-en="Your Name">آپ کا نام</label>
+      <input id="customerName" required maxlength="80" placeholder="Name">
+      <label data-ur="ای میل" data-en="Email">ای میل</label>
+      <input id="customerEmail" type="email" required maxlength="120" placeholder="Email">
+      <label data-ur="آپ کو کون سی سروس چاہیے؟" data-en="Which service do you need?">آپ کو کون سی سروس چاہیے؟</label>
+      <input id="customerService" required maxlength="100" placeholder="Service">
+      <label data-ur="تفصیل" data-en="Details">تفصیل</label>
+      <textarea id="customerDetails" maxlength="1000" placeholder="Details"></textarea>
+      <button type="submit" data-ur="آرڈر بھیجیں" data-en="Send Order">آرڈر بھیجیں</button>
+    </form>
+    <p id="orderMessage" class="small"></p>
   </div>
-  <div class="grid">
-   <div class="card"><div class="emoji">💻</div><h3 data-ur="جدید ڈیزائن" data-en="Modern Design">جدید ڈیزائن</h3><p data-ur="صاف ستھرا اور پروفیشنل ڈیزائن۔" data-en="Clean and professional design.">صاف ستھرا اور پروفیشنل ڈیزائن۔</p></div>
-   <div class="card"><div class="emoji">📱</div><h3 data-ur="موبائل فرینڈلی" data-en="Mobile Friendly">موبائل فرینڈلی</h3><p data-ur="موبائل، ٹیبلٹ اور کمپیوٹر پر بہتر تجربہ۔" data-en="A better experience on mobile, tablet and desktop.">موبائل، ٹیبلٹ اور کمپیوٹر پر بہتر تجربہ۔</p></div>
-   <div class="card"><div class="emoji">⚡</div><h3 data-ur="تیز رفتار" data-en="Fast Experience">تیز رفتار</h3><p data-ur="آسان اور تیز استعمال کے لیے ڈیزائن۔" data-en="Designed for simple and fast use.">آسان اور تیز استعمال کے لیے ڈیزائن۔</p></div>
-  </div>
- </div>
 </section>
-
-<section id="demos">
- <div class="container">
-  <div class="section-title">
-   <h2 data-ur="ہماری ڈیمو ویب سائٹس" data-en="Our Demo Websites">ہماری ڈیمو ویب سائٹس</h2>
-   <p data-ur="اپنی پسند کی ویب سائٹ کی قسم تلاش کریں۔" data-en="Find the type of website you need.">اپنی پسند کی ویب سائٹ کی قسم تلاش کریں۔</p>
-  </div>
-  <input class="searchbar" id="demoSearch" placeholder="ڈیمو تلاش کریں..." aria-label="Search demos">
-  <div class="grid" id="demoGrid">
-   <div class="card demo" data-name="business کاروبار"><div class="emoji">🏢</div><h3 data-ur="بزنس ویب سائٹ" data-en="Business Website">بزنس ویب سائٹ</h3><p data-ur="اپنے کاروبار کی آن لائن پہچان بنائیں۔" data-en="Build an online presence for your business.">اپنے کاروبار کی آن لائن پہچان بنائیں۔</p><a href="#contact" class="gold" data-ur="آرڈر کریں →" data-en="Order →">آرڈر کریں →</a></div>
-   <div class="card demo" data-name="shop store online دکان"><div class="emoji">🛒</div><h3 data-ur="آن لائن شاپ" data-en="Online Shop">آن لائن شاپ</h3><p data-ur="اپنی مصنوعات آن لائن دکھائیں۔" data-en="Showcase your products online.">اپنی مصنوعات آن لائن دکھائیں۔</p><a href="#contact" class="gold" data-ur="آرڈر کریں →" data-en="Order →">آرڈر کریں →</a></div>
-   <div class="card demo" data-name="portfolio پروفائل"><div class="emoji">🎨</div><h3 data-ur="پورٹ فولیو" data-en="Portfolio">پورٹ فولیو</h3><p data-ur="اپنا کام اور مہارتیں دکھائیں۔" data-en="Show your work and skills.">اپنا کام اور مہارتیں دکھائیں۔</p><a href="#contact" class="gold" data-ur="آرڈر کریں →" data-en="Order →">آرڈر کریں →</a></div>
-   <div class="card demo" data-name="blog بلاگ"><div class="emoji">📝</div><h3 data-ur="بلاگ ویب سائٹ" data-en="Blog Website">بلاگ ویب سائٹ</h3><p data-ur="اپنے مضامین اور خیالات شیئر کریں۔" data-en="Share your articles and ideas.">اپنے مضامین اور خیالات شیئر کریں۔</p><a href="#contact" class="gold" data-ur="آرڈر کریں →" data-en="Order →">آرڈر کریں →</a></div>
-   <div class="card demo" data-name="education school تعلیم"><div class="emoji">🎓</div><h3 data-ur="تعلیمی ویب سائٹ" data-en="Education Website">تعلیمی ویب سائٹ</h3><p data-ur="اسکول، اکیڈمی یا کورس کے لیے۔" data-en="For schools, academies or courses.">اسکول، اکیڈمی یا کورس کے لیے۔</p><a href="#contact" class="gold" data-ur="آرڈر کریں →" data-en="Order →">آرڈر کریں →</a></div>
-   <div class="card demo" data-name="restaurant food ریسٹورنٹ"><div class="emoji">🍽️</div><h3 data-ur="ریسٹورنٹ ویب سائٹ" data-en="Restaurant Website">ریسٹورنٹ ویب سائٹ</h3><p data-ur="مینو اور ریسٹورنٹ کی معلومات دکھائیں۔" data-en="Display your menu and restaurant details.">مینو اور ریسٹورنٹ کی معلومات دکھائیں۔</p><a href="#contact" class="gold" data-ur="آرڈر کریں →" data-en="Order →">آرڈر کریں →</a></div>
-  </div>
-  <p id="noResults" class="muted hidden">کوئی نتیجہ نہیں ملا۔</p>
- </div>
-</section>
-
-<section id="services">
- <div class="container">
-  <div class="section-title">
-   <h2 data-ur="ہماری سروسز" data-en="Our Services">ہماری سروسز</h2>
-  </div>
-  <div class="grid">
-   <div class="card"><div class="emoji">🌐</div><h3 data-ur="ویب سائٹ ڈیزائن" data-en="Website Design">ویب سائٹ ڈیزائن</h3><p data-ur="آپ کی ضرورت کے مطابق ویب سائٹ۔" data-en="A website tailored to your needs.">آپ کی ضرورت کے مطابق ویب سائٹ۔</p></div>
-   <div class="card"><div class="emoji">🔧</div><h3 data-ur="ویب سائٹ اپڈیٹ" data-en="Website Updates">ویب سائٹ اپڈیٹ</h3><p data-ur="موجودہ ویب سائٹ میں تبدیلیاں۔" data-en="Changes and improvements to existing websites.">موجودہ ویب سائٹ میں تبدیلیاں۔</p></div>
-   <div class="card"><div class="emoji">📈</div><h3 data-ur="بنیادی SEO" data-en="Basic SEO">بنیادی SEO</h3><p data-ur="سرچ انجن کے لیے بنیادی سیٹنگز۔" data-en="Basic search engine settings.">سرچ انجن کے لیے بنیادی سیٹنگز۔</p></div>
-  </div>
- </div>
-</section>
-
-<section id="contact">
- <div class="container">
-  <div class="section-title">
-   <h2 data-ur="اپنی ویب سائٹ آرڈر کریں" data-en="Order Your Website">اپنی ویب سائٹ آرڈر کریں</h2>
-   <p data-ur="اپنی تفصیلات بھیجیں، ہم آپ سے رابطہ کریں گے۔" data-en="Send your details and we will get in touch.">اپنی تفصیلات بھیجیں، ہم آپ سے رابطہ کریں گے۔</p>
-  </div>
-  <div class="card form-card">
-   <form id="orderForm">
-    <input id="customerName" maxlength="60" required placeholder="آپ کا نام / Your Name">
-    <input id="customerContact" maxlength="100" required placeholder="ای میل یا رابطہ نمبر / Email or Contact">
-    <select id="websiteType" required>
-     <option value="">ویب سائٹ کی قسم منتخب کریں / Select Website Type</option>
-     <option>Business Website</option><option>Online Shop</option>
-     <option>Portfolio</option><option>Blog</option>
-     <option>Education</option><option>Restaurant</option><option>Other</option>
-    </select>
-    <textarea id="customerMessage" maxlength="1000" required placeholder="اپنی ضرورت بتائیں / Describe your requirements"></textarea>
-    <button class="btn" type="submit">آرڈر بھیجیں / Send Order</button>
-    <p id="orderStatus" class="notice" aria-live="polite"></p>
-   </form>
-  </div>
- </div>
-</section>
-
-<section id="privacy">
- <div class="container">
-  <div class="section-title"><h2>Privacy Policy / پرائیویسی پالیسی</h2></div>
-  <div class="card">
-   <p>Saad Web Store ویب سائٹ کے استعمال کو بہتر بنانے کے لیے Google Analytics کے ذریعے عمومی وزٹ کی معلومات جمع کر سکتا ہے۔ آرڈر فارم میں دی گئی معلومات صرف رابطے اور درخواست کے جواب کے لیے استعمال ہوں گی۔ ہم وزیٹرز کی شناخت، پاس ورڈ یا حساس معلومات جمع کرنے کا ارادہ نہیں رکھتے۔</p>
-   <p>Google Analytics کے اپنے ڈیٹا اور پرائیویسی کے اصول لاگو ہوتے ہیں۔ اس ویب سائٹ کا استعمال کرتے ہوئے آپ اس پالیسی سے اتفاق کرتے ہیں۔</p>
-  </div>
- </div>
-</section>
-
-<section id="terms">
- <div class="container">
-  <div class="section-title"><h2>Terms & Conditions / شرائط</h2></div>
-  <div class="card">
-   <p>ویب سائٹ کی قیمت، وقت اور کام کی تفصیلات آرڈر پر بات چیت کے بعد طے ہوں گی۔ ڈیمو صرف نمونے ہیں۔ کسی بھی کام کی حتمی منظوری اور شرائط دونوں فریقوں کی رضامندی سے ہوں گی۔</p>
-  </div>
- </div>
-</section>
-
-<div class="container">
- <div class="ad-box">Advertisement Space — Google AdSense placement</div>
-</div>
 </main>
 
 <footer>
- <div class="container">
-  <div class="logo">Saad Web Store</div>
-  <p class="muted">© <span id="year"></span> Saad Web Store. All rights reserved.</p>
-  <a href="#about">About</a>
-  <a href="#privacy">Privacy Policy</a>
-  <a href="#terms">Terms</a>
-  <a href="#contact">Contact</a>
-  <p><button class="btn outline" id="adminOpen">Admin Login</button></p>
- </div>
+  <p>© 2026 Saad Web Store. All rights reserved.</p>
+  <button id="adminOpen" type="button">Admin</button>
 </footer>
 
-<!-- Admin Login -->
+<!-- Admin Login Modal -->
 <div class="modal" id="adminModal">
- <div class="modal-box">
-  <button class="close" data-close="adminModal">Close ✕</button>
-  <h2>Admin Login</h2>
-  <form id="loginForm">
-   <input type="email" id="adminEmail" required placeholder="Admin Email">
-   <input type="password" id="adminPassword" required placeholder="Password">
-   <button class="btn" type="submit">Login</button>
-   <p id="loginStatus" class="notice"></p>
-  </form>
- </div>
+  <div class="modal-content">
+    <button class="close" id="closeAdmin" type="button">Close</button>
+    <h2>Admin Login</h2>
+    <form id="loginForm">
+      <label>Email</label>
+      <input id="adminEmail" type="email" required autocomplete="username">
+      <label>Password</label>
+      <input id="adminPassword" type="password" required autocomplete="current-password">
+      <button type="submit">Login</button>
+    </form>
+    <p id="loginMessage" class="small"></p>
+
+    <div id="adminPanel">
+      <h2>Admin Dashboard</h2>
+      <div class="stats">
+        <div class="stat">Total Visits<strong id="visitCount">0</strong></div>
+        <div class="stat">Total Orders<strong id="orderCount">0</strong></div>
+      </div>
+      <h3>Recent Orders</h3>
+      <div id="ordersList">No orders loaded.</div>
+      <br>
+      <button id="logoutBtn" type="button">Logout</button>
+    </div>
+  </div>
 </div>
 
-<!-- Dashboard -->
-<div class="modal" id="dashboardModal">
- <div class="modal-box">
-  <button class="close" data-close="dashboardModal">Close ✕</button>
-  <h2>Admin Dashboard</h2>
-  <p id="adminWelcome" class="muted"></p>
-  <div class="stats">
-   <div class="stat"><strong id="totalViews">0</strong>Total Page Views</div>
-   <div class="stat"><strong id="todayViews">0</strong>Today's Views</div>
-   <div class="stat"><strong id="monthViews">0</strong>This Month</div>
-   <div class="stat"><strong id="totalOrders">0</strong>Orders</div>
-  </div>
-  <h3>Recent Visitor Activity</h3>
-  <div class="table-wrap">
-   <table>
-    <thead><tr><th>Page</th><th>Language</th><th>Date</th></tr></thead>
-    <tbody id="visitorRows"><tr><td colspan="3">Loading...</td></tr></tbody>
-   </table>
-  </div>
-  <h3>Recent Orders</h3>
-  <div id="ordersList" class="notice">Loading...</div>
-  <p><button class="btn secondary" id="refreshDashboard">Refresh Data</button>
-  <button class="btn outline" id="logoutBtn">Logout</button></p>
-  <p class="muted">Visitor activity is anonymous. This dashboard does not show visitors' private identity or IP addresses.</p>
- </div>
-</div>
-
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 
 <script>
-/* Firebase connection */
+/* Firebase configuration */
 const firebaseConfig = {
- apiKey: "AIzaSyDLVq6_nF4sjuprP4N8lk3U8MkxD-YZPYo",
- authDomain: "saad-web-store.firebaseapp.com",
- projectId: "saad-web-store",
- storageBucket: "saad-web-store.firebasestorage.app",
- messagingSenderId: "586567980565",
- appId: "1:586567980565:web:af4715e7f7a7f88658601c"
+  apiKey: "AIzaSyDLVq6_nF4sjuprP4N8lk3U8MkxD-YZPYo",
+  authDomain: "saad-web-store.firebaseapp.com",
+  projectId: "saad-web-store",
+  storageBucket: "saad-web-store.firebasestorage.app",
+  messagingSenderId: "586567980565",
+  appId: "1:586567980565:web:af4715e7f7a7f88658601c"
 };
 
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 const db = firebase.firestore();
 
-/* Your Firebase Admin UID */
+/* Your Firebase admin user UID */
 const ADMIN_UID = "LmLUNgTiaVSzvvJAyBJvsWTlQx63";
 
 const $ = id => document.getElementById(id);
-let currentLanguage = localStorage.getItem("saadLanguage") || "ur";
 
 /* Language switch */
-function setLanguage(lang){
- currentLanguage = lang;
- localStorage.setItem("saadLanguage",lang);
- document.documentElement.lang = lang;
- document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+let currentLanguage = localStorage.getItem("saadLanguage") || "ur";
 
- document.querySelectorAll("[data-ur][data-en]").forEach(el=>{
-  el.innerHTML = el.dataset[lang];
- });
- $("languageBtn").textContent = lang === "ur" ? "English" : "اردو";
- $("demoSearch").placeholder = lang === "ur" ? "ڈیمو تلاش کریں..." : "Search demos...";
+function setLanguage(lang){
+  currentLanguage = lang;
+  localStorage.setItem("saadLanguage", lang);
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-ur][data-en]").forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
+
+  $("languageBtn").textContent = lang === "ur" ? "English" : "اردو";
+  $("customerName").placeholder = lang === "ur" ? "اپنا نام لکھیں" : "Enter your name";
+  $("customerEmail").placeholder = lang === "ur" ? "اپنی ای میل لکھیں" : "Enter your email";
+  $("customerService").placeholder = lang === "ur" ? "سروس کا نام" : "Service name";
+  $("customerDetails").placeholder = lang === "ur" ? "مزید تفصیل" : "More details";
 }
-$("languageBtn").addEventListener("click",()=>{
- setLanguage(currentLanguage === "ur" ? "en" : "ur");
+$("languageBtn").addEventListener("click", () => {
+  setLanguage(currentLanguage === "ur" ? "en" : "ur");
 });
 setLanguage(currentLanguage);
 
-/* Header hides while scrolling down and returns while scrolling up */
+/* Hide header on scroll down, show on scroll up */
 let lastScroll = window.scrollY;
-window.addEventListener("scroll",()=>{
- const now = window.scrollY;
- if(now > lastScroll && now > 130){
-  $("mainHeader").classList.add("hide");
- }else{
-  $("mainHeader").classList.remove("hide");
- }
- lastScroll = now;
+window.addEventListener("scroll", () => {
+  const now = window.scrollY;
+  if (now > lastScroll && now > 130) {
+    $("mainHeader").classList.add("hide");
+  } else {
+    $("mainHeader").classList.remove("hide");
+  }
+  lastScroll = now;
+}, {passive:true});
+
+/* Admin modal */
+$("adminOpen").addEventListener("click", () => {
+  $("adminModal").style.display = "block";
+});
+$("closeAdmin").addEventListener("click", () => {
+  $("adminModal").style.display = "none";
+});
+$("adminModal").addEventListener("click", e => {
+  if (e.target === $("adminModal")) $("adminModal").style.display = "none";
 });
 
-/* Demo search */
-$("demoSearch").addEventListener("input",()=>{
- const term = $("demoSearch").value.toLowerCase().trim();
- let count = 0;
- document.querySelectorAll(".demo").forEach(card=>{
-  const match = (card.innerText + " " + card.dataset.name).toLowerCase().includes(term);
-  card.classList.toggle("hidden",!match);
-  if(match) count++;
- });
- $("noResults").classList.toggle("hidden",count !== 0);
-});
-
-/* Modals */
-$("adminOpen").onclick = () => $("adminModal").style.display = "block";
-document.querySelectorAll("[data-close]").forEach(btn=>{
- btn.onclick = () => $(btn.dataset.close).style.display = "none";
-});
-window.addEventListener("click",e=>{
- if(e.target.classList.contains("modal")) e.target.style.display = "none";
-});
-
-/* Anonymous visit tracking */
+/* Record one visit per browser session */
 async function recordVisit(){
- try{
-  await db.collection("visits").add({
-   page: location.pathname,
-   language: currentLanguage,
-   createdAt: firebase.firestore.FieldValue.serverTimestamp()
-  });
- }catch(error){
-  console.warn("Visit tracking unavailable:",error.message);
- }
+  if (sessionStorage.getItem("saadVisitRecorded")) return;
+  try {
+    await db.collection("visits").add({
+      createdAt: firebase.firestore.FieldValue.serverTimestamp()
+    });
+    sessionStorage.setItem("saadVisitRecorded", "yes");
+  } catch(error) {
+    console.log("Visit tracking:", error.message);
+  }
 }
 recordVisit();
 
-/* Order form */
-$("orderForm").addEventListener("submit",async e=>{
- e.preventDefault();
- const btn = e.submitter;
- btn.disabled = true;
- $("orderStatus").textContent = "Sending...";
- try{
-  await db.collection("orders").add({
-   name: $("customerName").value.trim(),
-   contact: $("customerContact").value.trim(),
-   websiteType: $("websiteType").value,
-   message: $("customerMessage").value.trim(),
-   createdAt: firebase.firestore.FieldValue.serverTimestamp()
-  });
-  $("orderStatus").textContent = "Your request has been sent successfully!";
-  $("orderForm").reset();
- }catch(error){
-  $("orderStatus").textContent = "Could not send. Please try again later.";
-  console.error(error);
- }
- btn.disabled = false;
+/* Customer order form */
+$("orderForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const message = $("orderMessage");
+  message.textContent = "Sending...";
+
+  try {
+    await db.collection("orders").add({
+      name: $("customerName").value.trim(),
+      email: $("customerEmail").value.trim(),
+      service: $("customerService").value.trim(),
+      details: $("customerDetails").value.trim(),
+      createdAt: firebase.firestore.FieldValue.serverTimestamp()
+    });
+
+    message.textContent = "Your order has been submitted successfully.";
+    $("orderForm").reset();
+  } catch(error) {
+    console.error(error);
+    message.textContent = "Could not send order. Please try again later.";
+  }
 });
 
 /* Admin authentication */
-$("loginForm").addEventListener("submit",async e=>{
- e.preventD
+$("loginForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("loginMessage").textContent = "Checking login...";
+
+  try {
+    const result = await auth.signInWithEmailAndPassword(
+      $("adminEmail").value.trim(),
+      $("adminPassword").value
+    );
+
+    if (result.user.uid !== ADMIN_UID) {
+      await auth.signOut();
+      $("loginMessage").textContent = "This account is not authorized as admin.";
+      return;
+    }
+
+    $("loginMessage").textContent = "Login successful.";
+    $("loginForm").style.display = "none";
+    $("adminPanel").style.display = "block";
+    await loadDashboard();
+
+  } catch(error) {
+    $("loginMessage").textContent = "Login failed: " + error.message;
+  }
+});
+
+/* Load dashboard data */
+async function loadDashboard(){
+  try {
+    const visits = await db.collection("visits").get();
+    const orders = await db.collection("orders").orderBy("createdAt","desc").limit(30).get();
+
+    $("visitCount").textContent = visits.size;
+    $("orderCount").textContent = orders.size;
+
+    const list = $("ordersList");
+    list.innerHTML = "";
+
+    if (orders.empty) {
+      list.textContent = "No orders yet.";
+      return;
+    }
+
+    orders.forEach(doc => {
+      const data = doc.data();
+      const item = document.createElement("div");
+      item.className = "card";
+      item.style.marginBottom = "12px";
+
+      const heading = document.createElement("h3");
+      heading.textContent = data.name || "Customer";
+
+      const details = document.createElement("p");
+      details.textContent =
+        "Email: " + (data.email || "") +
+        " | Service: " + (data.service || "") +
+        " | Details: " + (data.details || "");
+
+      item.appendChild(heading);
+      item.appendChild(details);
+      list.appendChild(item);
+    });
+
+  } catch(error) {
+    console.error(error);
+    $("ordersList").textContent = "Could not load dashboard data. Check Firestore rules.";
+  }
+}
+
+/* Keep admin panel closed after logout */
+$("logoutBtn").addEventListener("click", async () => {
+  await auth.signOut();
+  $("adminPanel").style.display = "none";
+  $("loginForm").style.display = "block";
+  $("loginForm").reset();
+  $("loginMessage").textContent = "You have logged out.";
+});
+</script>
+</body>
+</html>
