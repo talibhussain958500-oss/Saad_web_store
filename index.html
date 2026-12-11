@@ -3,783 +3,337 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#07152b">
-<meta name="description" content="Saad Web Store — Professional websites, graphic design and creative digital solutions.">
-<meta property="og:title" content="Saad Web Store">
-<meta property="og:description" content="Creative digital solutions for your ideas and business.">
-<title>Saad Web Store | Creative Digital Solutions</title>
+<meta name="description" content="Saad Web Store - Professional Website Design, Digital Services and Live Website Demos.">
+<title>Saad Web Store | Digital Excellence</title>
 
-<!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FEBPQSHNLH"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
+window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-FEBPQSHNLH');
+gtag('js',new Date());
+gtag('config','G-FEBPQSHNLH');
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
- --bg:#07152b;
- --bg2:#0b1d38;
- --panel:#102544;
- --gold:#e9bd68;
- --gold2:#ffdf9a;
- --white:#f7f9ff;
- --muted:#a9b8cc;
- --line:rgba(255,255,255,.11);
- --blue:#3988ff;
- --green:#20c997;
+--bg:#07152b;--panel:#102746;--gold:#f0c675;
+--white:#f7f9ff;--muted:#b2c0d3;
+--line:#ffffff19;--green:#20c997;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{
- background:var(--bg);color:var(--white);
- font-family:Inter,Arial,sans-serif;
- line-height:1.7;overflow-x:hidden
-}
-body[dir="rtl"]{font-family:"Noto Nastaliq Urdu",Arial,sans-serif}
-a{color:inherit;text-decoration:none}
-button,input,textarea{font:inherit}
-button{cursor:pointer}
-.container{width:min(1160px,91%);margin:auto}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.7}
+body[dir=rtl]{font-family:"Noto Nastaliq Urdu",Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font:inherit}
+.container{width:min(1150px,92%);margin:auto}
 .gold{color:var(--gold)}
 .muted{color:var(--muted)}
-.section{padding:95px 0;position:relative}
-.section-heading{text-align:center;max-width:700px;margin:0 auto 45px}
-.eyebrow{
- display:inline-block;color:var(--gold);font-size:12px;
- letter-spacing:2px;text-transform:uppercase;font-weight:800;
- border:1px solid rgba(233,189,104,.3);
- padding:7px 14px;border-radius:30px;margin-bottom:15px
-}
-.section-heading h2{font-size:clamp(27px,4vw,42px);line-height:1.3;margin-bottom:12px}
-.section-heading p{color:var(--muted);font-size:15px}
-.btn{
- display:inline-flex;align-items:center;justify-content:center;gap:9px;
- padding:13px 23px;border-radius:9px;border:1px solid transparent;
- background:linear-gradient(135deg,var(--gold2),var(--gold));
- color:#152039;font-weight:800;font-size:14px;
- transition:.25s;box-shadow:0 8px 28px rgba(233,189,104,.15)
-}
-.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(233,189,104,.27)}
-.btn-outline{
- background:transparent;border-color:rgba(233,189,104,.55);
- color:var(--gold);box-shadow:none
-}
-.btn-outline:hover{background:rgba(233,189,104,.1)}
-/* Header */
-header{
- position:fixed;top:0;left:0;width:100%;z-index:1000;
- background:rgba(7,21,43,.88);backdrop-filter:blur(16px);
- border-bottom:1px solid var(--line);
- transition:transform .32s ease,background .3s
-}
-header.hide{transform:translateY(-110%)}
-.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;white-space:nowrap}
-.brand-mark{
- width:39px;height:39px;border-radius:12px;
- display:grid;place-items:center;
- background:linear-gradient(135deg,var(--gold2),var(--gold));
- color:#10203a;font-size:19px;font-weight:900;
- box-shadow:0 5px 20px #e9bd6833
-}
-.nav-links{display:flex;align-items:center;gap:25px}
-.nav-links a{font-size:13px;color:#d7e1ef;transition:.2s}
-.nav-links a:hover{color:var(--gold)}
-.nav-actions{display:flex;align-items:center;gap:10px}
-#languageBtn{
- border:1px solid rgba(233,189,104,.45);background:transparent;
- color:var(--gold);padding:9px 13px;border-radius:8px;font-weight:700
-}
-.menu-toggle{display:none;background:transparent;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:8px}
-/* Hero */
-.hero{
- min-height:730px;padding:155px 0 95px;position:relative;overflow:hidden;
- display:flex;align-items:center;
- background:
- radial-gradient(ellipse at 80% 30%,rgba(34,104,190,.24),transparent 38%),
- radial-gradient(ellipse at 15% 80%,rgba(233,189,104,.09),transparent 35%),
- linear-gradient(135deg,#07152b,#0b2040 60%,#07152b)
-}
-.hero:before{
- content:"";position:absolute;width:500px;height:500px;border-radius:50%;
- border:1px solid rgba(233,189,104,.13);right:-190px;top:80px;
- box-shadow:0 0 0 45px rgba(233,189,104,.025),0 0 0 90px rgba(233,189,104,.02)
-}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center;position:relative;z-index:1}
-.hero-copy .eyebrow{margin-bottom:22px}
-.hero h1{font-size:clamp(37px,5.3vw,65px);line-height:1.18;font-weight:900;margin-bottom:22px;letter-spacing:-1.5px}
+header{position:sticky;top:0;z-index:99;background:#07152bf2;border-bottom:1px solid var(--line);backdrop-filter:blur(15px)}
+nav{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:22px;font-weight:900}
+.logo span{color:var(--gold)}
+.navlinks{display:flex;gap:22px;align-items:center;font-size:13px}
+.navlinks a:hover{color:var(--gold)}
+#lang{padding:9px 14px;background:transparent;border:1px solid var(--gold);border-radius:9px;color:var(--gold)}
+.btn{display:inline-block;padding:12px 22px;border-radius:9px;background:linear-gradient(120deg,#ffe5a8,#dcae51);color:#10203a;font-weight:800;border:0;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #e9bd6840}
+.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.hero{padding:100px 0 90px;background:radial-gradient(ellipse at 80% 30%,#24558a55,transparent 45%),linear-gradient(140deg,#07152b,#102c4c,#07152b);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;border:1px solid #e9bd6855;border-radius:30px;padding:6px 15px;color:var(--gold);font-size:12px;margin-bottom:20px}
+.hero h1{font-size:clamp(37px,5vw,65px);line-height:1.3;font-weight:900;margin-bottom:20px}
 .hero h1 span{color:var(--gold)}
-.hero-copy>p{font-size:16px;color:#b7c5d8;max-width:590px;margin-bottom:30px}
-.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
-.hero-note{display:flex;align-items:center;gap:13px;margin-top:35px;color:#aebdd0;font-size:12px}
-.live-dot{width:9px;height:9px;background:var(--green);border-radius:50%;box-shadow:0 0 0 5px #20c99722}
-.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
-.orbit{
- width:310px;height:310px;border-radius:50%;
- border:1px solid rgba(233,189,104,.3);
- display:grid;place-items:center;position:relative;
- box-shadow:0 0 80px rgba(46,126,218,.13),inset 0 0 55px rgba(46,126,218,.09);
- animation:float 5s ease-in-out infinite
+.hero p{color:var(--muted);max-width:570px;margin-bottom:25px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{min-height:320px;display:grid;place-items:center;position:relative}
+.circle{width:270px;height:270px;border:1px solid #e9bd6877;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 80px #3988ff22,inset 0 0 40px #3988ff22}
+.circle b{width:155px;height:155px;border-radius:35px;display:grid;place-items:center;background:linear-gradient(145deg,#24476e,#0b1d38);border:1px solid var(--gold);font-size:48px;color:var(--gold)}
+.float{position:absolute;padding:12px 18px;background:#183453;border:1px solid var(--line);border-radius:12px;font-size:12px}
+.float strong{display:block;color:var(--gold)}
+.f1{top:25px;right:0}.f2{bottom:25px;left:0}
+.section{padding:85px 0}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font-size:clamp(27px,4vw,40px);margin-bottom:10px}
+.heading p{color:var(--muted)}
+.trust{padding:25px 0;background:#0c203a;border-block:1px solid var(--line)}
+.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:20px}
+.trust strong{display:block;color:var(--gold);font-size:20px}
+.trust span{font-size:12px;color:var(--muted)}
+.services,.demos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service,.demo{background:linear-gradient(145deg,#142e4d,#0b1c34);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.3s}
+.service{padding:26px}
+.service:hover,.demo:hover{transform:translateY(-7px);border-color:#e9bd6888;box-shadow:0 18px 40px #0004}
+.service-icon{font-size:30px;color:var(--gold);margin-bottom:12px}
+.service h3,.demo h3{margin-bottom:7px}
+.service p,.demo p{color:var(--muted);font-size:13px}
+.demo-art{height:180px;display:grid;place-items:center;font-size:65px;background:linear-gradient(135deg,#204d79,#102342)}
+.demo:nth-child(2) .demo-art{background:linear-gradient(135deg,#563e69,#132847)}
+.demo:nth-child(3) .demo-art{background:linear-gradient(135deg,#246258,#102847)}
+.demo:nth-child(4) .demo-art{background:linear-gradient(135deg,#594c29,#172b46)}
+.demo:nth-child(5) .demo-art{background:linear-gradient(135deg,#284f75,#173d55)}
+.demo:nth-child(6) .demo-art{background:linear-gradient(135deg,#713e48,#17243d)}
+.demo-info{padding:20px}
+.demo-info p{min-height:48px;margin-bottom:15px}
+.demo-info .btn{width:100%;text-align:center}
+.about{background:#0b1e38}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-art{min-height:280px;border-radius:20px;border:1px solid #e9bd6855;background:radial-gradient(circle,#244f79,#0b1c35);display:grid;place-items:center;color:var(--gold);font-size:65px;font-weight:900}
+.about p{color:var(--muted);margin:15px 0}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px}
+.points span:before{content:"✓ ";color:var(--gold)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.step{padding:22px 12px;text-align:center;border:1px solid var(--line);background:#102544;border-radius:14px}
+.step b{display:block;font-size:30px;color:var(--gold)}
+.step p{font-size:12px;color:var(--muted)}
+.contact{background:#0b1e38}
+.contactbox{max-width:650px;margin:auto;background:#102746;border:1px solid var(--line);padding:30px;border-radius:17px}
+.contactbox input,.contactbox textarea{width:100%;padding:13px;margin:7px 0 15px;background:#081a31;border:1px solid var(--line);border-radius:8px;color:white}
+.contactbox label{font-size:13px}
+.contactbox button{width:100%}
+footer{padding:35px 0;background:#040d1b;text-align:center;color:var(--muted);font-size:12px}
+.wa{position:fixed;bottom:20px;left:20px;z-index:90;background:#20c767;color:white;border-radius:50%;width:55px;height:55px;display:grid;place-items:center;font-size:25px;box-shadow:0 8px 25px #0006}
+#demoPage{display:none;min-height:85vh;padding:50px 0;background:radial-gradient(ellipse at top,#193c60,#07152b 70%)}
+.demo-nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);gap:10px}
+.demo-hero{text-align:center;padding:80px 10px}
+.demo-hero h1{font-size:clamp(32px,6vw,55px);margin:20px 0}
+.demo-hero p{color:var(--muted);max-width:650px;margin:0 auto 25px}
+.demo-products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:30px auto}
+.product{padding:25px;background:#142d4b;border:1px solid var(--line);border-radius:14px;text-align:center}
+.product div{font-size:40px;margin-bottom:10px}
+.product p{font-size:12px;color:var(--muted)}
+.demo-footer{text-align:center;padding:35px;color:var(--muted)}
+@media(max-width:800px){
+.hero-grid,.about-grid{grid-template-columns:1fr;text-align:center}
+.hero p{margin-inline:auto}
+.hero .actions{justify-content:center}
+.services,.demos{grid-template-columns:repeat(2,1fr)}
+.process{grid-template-columns:repeat(2,1fr)}
+.hero-art{min-height:270px}
 }
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(233,189,104,.16);border-radius:50%}
-.orbit:before{inset:25px}.orbit:after{inset:-25px}
-.orbit-logo{
- width:170px;height:170px;border-radius:36px;
- display:grid;place-items:center;
- background:linear-gradient(145deg,#18365c,#0c1e38);
- border:1px solid rgba(233,189,104,.45);
- box-shadow:0 25px 80px #0008;
- color:var(--gold);font-size:65px;font-weight:900
-}
-.float-card{
- position:absolute;background:#122b4b;border:1px solid var(--line);
- border-radius:12px;padding:13px 17px;box-shadow:0 15px 40px #0005;
- font-size:12px;color:#dce7f4
-}
-.float-card b{display:block;color:var(--gold);font-size:14px}
-.fc-one{top:45px;right:0}.fc-two{bottom:45px;left:0}
-@keyframes float{50%{transform:translateY(-13px)}}
-/* Trust strip */
-.trust-strip{border-block:1px solid var(--line);background:#0a1b34}
-.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:23px 0;text-align:center}
-.trust-item strong{display:block;color:var(--gold);font-size:18px}
-.trust-item span{color:var(--muted);font-size:12px}
-/* Services */
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service-card{
- background:linear-gradient(145deg,#102746,#0b1c35);
- border:1px solid var(--line);border-radius:16px;padding:28px;
- transition:.3s;position:relative;overflow:hidden
-}
-.service-card:after{
- content:"";position:absolute;width:120px;height:120px;border-radius:50%;
- background:#e9bd680d;top:-55px;right:-45px;transition:.3s
-}
-.service-card:hover{transform:translateY(-7px);border-color:#e9bd6877;box-shadow:0 18px 45px #0003}
-.service-icon{
- width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
- background:rgba(233,189,104,.12);color:var(--gold);font-size:24px;margin-bottom:20px
-}
-.service-card h3{font-size:18px;margin-bottom:10px}
-.service-card p{color:var(--muted);font-size:13px}
-/* About */
-.about{background:linear-gradient(180deg,#0a1b34,#0b1d38)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.about-visual{
- min-height:330px;border:1px solid rgba(233,189,104,.25);border-radius:20px;
- background:radial-gradient(circle at 50% 45%,#204a73,#102745 55%,#0b1b33);
- display:grid;place-items:center;position:relative;overflow:hidden
-}
-.about-visual strong{font-size:clamp(42px,7vw,75px);color:var(--gold);letter-spacing:-3px}
-.about-visual span{position:absolute;bottom:28px;color:#c0cede;font-size:12px;letter-spacing:3px}
-.about-copy h2{font-size:clamp(28px,4vw,40px);line-height:1.3;margin-bottom:18px}
-.about-copy p{color:var(--muted);font-size:14px;margin-bottom:20px}
-.about-points{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px}
-.about-point{font-size:13px;color:#dce6f2}
-.about-point:before{content:"✓";color:var(--gold);font-weight:900;margin-left:8px}
-/* Portfolio */
-.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.portfolio-card{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#102544}
-.portfolio-art{height:190px;display:grid;place-items:center;font-size:43px;color:var(--gold);background:linear-gradient(135deg,#183d65,#0b1d37)}
-.portfolio-card:nth-child(2) .portfolio-art{background:linear-gradient(135deg,#44365d,#132b4a)}
-.portfolio-card:nth-child(3) .portfolio-art{background:linear-gradient(135deg,#24534f,#102a45)}
-.portfolio-info{padding:20px}
-.portfolio-info h3{font-size:16px;margin-bottom:6px}
-.portfolio-info p{font-size:12px;color:var(--muted)}
-/* Process */
-.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.process-card{text-align:center;padding:25px 16px;border:1px solid var(--line);border-radius:14px;background:#0c203c}
-.process-num{font-size:29px;color:var(--gold);font-weight:900;margin-bottom:10px}
-.process-card h3{font-size:15px;margin-bottom:7px}
-.process-card p{font-size:12px;color:var(--muted)}
-/* Contact */
-.contact{background:linear-gradient(180deg,#0a1b34,#07152b)}
-.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}
-.contact-info{padding:15px 0}
-.contact-info h3{font-size:25px;margin-bottom:12px}
-.contact-info>p{color:var(--muted);font-size:14px;margin-bottom:25px}
-.contact-detail{display:flex;gap:13px;align-items:center;margin:17px 0;color:#dce6f2;font-size:13px}
-.contact-detail span:first-child{
- width:42px;height:42px;display:grid;place-items:center;
- background:#e9bd6819;color:var(--gold);border-radius:12px;font-size:18px
-}
-.contact-form{
- background:#102544;border:1px solid var(--line);padding:30px;border-radius:17px;
- box-shadow:0 20px 60px #0002
-}
-.contact-form h3{font-size:22px;margin-bottom:5px}
-.contact-form>p{color:var(--muted);font-size:12px;margin-bottom:20px}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-.field{margin-bottom:13px}
-.field.full{grid-column:1/-1}
-.field label{display:block;font-size:12px;color:#d9e4f1;margin-bottom:6px}
-.field input,.field textarea,.field select{
- width:100%;padding:13px 14px;border:1px solid #ffffff20;
- border-radius:8px;background:#091b34;color:white;outline:none;font-size:13px
-}
-.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}
-.field textarea{min-height:115px;resize:vertical}
-.field select option{background:#102544}
-.form-status{font-size:12px;margin-top:12px;color:var(--gold);overflow-wrap:anywhere}
-.form-status a{color:var(--green);text-decoration:underline}
-.submit-btn{width:100%;margin-top:5px}
-.privacy-note{font-size:10px;color:#8496ad;margin-top:12px}
-/* Footer */
-footer{background:#040d1b;border-top:1px solid var(--line);padding:35px 0 20px}
-.footer-main{display:flex;justify-content:space-between;gap:25px;align-items:center;padding-bottom:25px}
-.footer-main p{font-size:12px;color:var(--muted);max-width:420px;margin-top:8px}
-.footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:12px;color:#b9c7d8}
-.footer-bottom{border-top:1px solid var(--line);padding-top:18px;text-align:center;color:#7f91a8;font-size:11px}
-/* Admin */
-.admin-modal{display:none;position:fixed;inset:0;background:#000c;z-index:3000;padding:15px;overflow:auto}
-.admin-box{max-width:760px;margin:5vh auto;background:#0d213d;border:1px solid #ffffff20;border-radius:16px;padding:25px;color:white}
-.admin-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
-.close-btn{background:#243c5b;color:white;border:0;border-radius:7px;padding:8px 13px}
-.admin-box input{width:100%;padding:12px;border:1px solid #ffffff25;border-radius:8px;background:#07172d;color:white;margin:7px 0 13px}
-.admin-box label{font-size:12px}
-.admin-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
-.admin-stat{background:#142f50;padding:18px;border-radius:10px;color:#aebdd0;font-size:12px}
-.admin-stat strong{display:block;color:var(--gold);font-size:25px}
-.order-entry{background:#142f50;border:1px solid #ffffff12;padding:15px;border-radius:10px;margin:12px 0;overflow-wrap:anywhere}
-.order-entry h4{color:var(--gold);margin-bottom:5px}
-.order-entry p{font-size:12px;color:#d2ddeb;margin:4px 0}
-.admin-message{font-size:12px;color:var(--gold);margin-top:10px}
-#adminPanel{display:none}
-#adminLoginForm{display:block}
-.admin-tools{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
-.admin-tools button{padding:9px 13px;border-radius:7px;border:0;background:#24496e;color:white}
-.admin-tools .logout{background:#8f3442}
-.whatsapp-float{
- position:fixed;bottom:20px;left:20px;z-index:900;
- width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
- background:#20c767;color:white;font-size:25px;
- box-shadow:0 8px 25px #0005;transition:.2s
-}
-.whatsapp-float:hover{transform:translateY(-4px)}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
-.reveal.visible{opacity:1;transform:translateY(0)}
-@media(max-width:900px){
- .hero-grid{grid-template-columns:1fr;text-align:center}
- .hero-copy>p{margin-inline:auto}
- .hero-buttons,.hero-note{justify-content:center}
- .hero-art{min-height:340px}
- .services-grid,.portfolio-grid{grid-template-columns:repeat(2,1fr)}
- .about-grid,.contact-grid{grid-template-columns:1fr}
- .process-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:650px){
- .navbar{min-height:68px;flex-wrap:wrap;padding:10px 0}
- .menu-toggle{display:block}
- .nav-links{
-  display:none;position:absolute;top:68px;right:0;left:0;
-  padding:18px 5%;background:#0a1b34;border-bottom:1px solid var(--line);
-  flex-direction:column;align-items:stretch;gap:15px
- }
- .nav-links.open{display:flex}
- .nav-links a{padding:5px 0}
- .nav-actions .btn{display:none}
- .hero{min-height:auto;padding:135px 0 65px}
- .hero h1{font-size:37px}
- .hero-copy>p{font-size:14px}
- .orbit{width:230px;height:230px}
- .orbit-logo{width:125px;height:125px;font-size:48px}
- .hero-art{min-height:280px}
- .fc-one{right:-4px;top:20px}.fc-two{left:-4px;bottom:20px}
- .trust-inner{grid-template-columns:1fr;gap:18px}
- .section{padding:70px 0}
- .services-grid,.portfolio-grid{grid-template-columns:1fr}
- .process-grid{grid-template-columns:1fr 1fr}
- .about-points{grid-template-columns:1fr}
- .form-grid{grid-template-columns:1fr}
- .field.full{grid-column:auto}
- .contact-form{padding:20px}
- .footer-main{align-items:flex-start;flex-direction:column}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+@media(max-width:560px){
+.navlinks{display:none}
+.services,.demos,.demo-products{grid-template-columns:1fr}
+.trustgrid{grid-template-columns:1fr}
+.section{padding:65px 0}
+.hero{padding:65px 0}
+.circle{width:220px;height:220px}
+.circle b{width:125px;height:125px;font-size:38px}
+.points{grid-template-columns:1fr}
 }
 </style>
 </head>
-
 <body>
-<header id="mainHeader">
- <div class="container navbar">
-  <a class="brand" href="#home">
-   <span class="brand-mark">S</span>
-   <span>Saad <span class="gold">Web Store</span></span>
-  </a>
-  <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu">☰</button>
-  <nav class="nav-links" id="navLinks">
-   <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
-   <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
-   <a href="#about" data-ur="ہمارے بارے میں" data-en="About">ہمارے بارے میں</a>
-   <a href="#portfolio" data-ur="پورٹ فولیو" data-en="Portfolio">پورٹ فولیو</a>
-   <a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
-  </nav>
-  <div class="nav-actions">
-   <button id="languageBtn" type="button">English</button>
-   <a class="btn" href="#contact" data-ur="کام شروع کریں" data-en="Get Started">کام شروع کریں</a>
-  </div>
- </div>
+
+<header>
+<nav class="container">
+<a href="#" class="logo">SAAD <span>WEB STORE</span></a>
+<div class="navlinks">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#demos">Demos</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+<div style="display:flex;gap:9px">
+<button id="lang" onclick="toggleLang()">English / اردو</button>
+</div>
+</nav>
 </header>
 
-<main>
+<main id="mainPage">
 <section class="hero" id="home">
- <div class="container hero-grid">
-  <div class="hero-copy">
-   <span class="eyebrow" data-ur="آپ کے آئیڈیاز، ہماری تخلیق" data-en="YOUR IDEAS, OUR CREATIVITY">آپ کے آئیڈیاز، ہماری تخلیق</span>
-   <h1 data-ur="آپ کے خوابوں کو دیں ایک <span>ڈیجیٹل</span> پہچان" data-en="Give Your Dreams a <span>Digital</span> Identity">آپ کے خوابوں کو دیں ایک <span>ڈیجیٹل</span> پہچان</h1>
-   <p data-ur="ہم جدید ویب سائٹس، گرافک ڈیزائن اور تخلیقی ڈیجیٹل سلوشنز کے ذریعے آپ کے آئیڈیاز کو حقیقت میں بدلنے میں مدد کرتے ہیں۔" data-en="We help turn your ideas into reality with modern websites, graphic design and creative digital solutions.">ہم جدید ویب سائٹس، گرافک ڈیزائن اور تخلیقی ڈیجیٹل سلوشنز کے ذریعے آپ کے آئیڈیاز کو حقیقت میں بدلنے میں مدد کرتے ہیں۔</p>
-   <div class="hero-buttons">
-    <a class="btn" href="#contact" data-ur="اپنا پروجیکٹ شروع کریں →" data-en="Start Your Project →">اپنا پروجیکٹ شروع کریں →</a>
-    <a class="btn btn-outline" href="#services" data-ur="سروسز دیکھیں" data-en="Explore Services">سروسز دیکھیں</a>
-   </div>
-   <div class="hero-note"><span class="live-dot"></span><span data-ur="آپ کے نئے آئیڈیا کے لیے تیار" data-en="Ready for your next idea">آپ کے نئے آئیڈیا کے لیے تیار</span></div>
-  </div>
-  <div class="hero-art">
-   <div class="orbit"><div class="orbit-logo">SWS</div></div>
-   <div class="float-card fc-one">✦ <b data-ur="جدید ڈیزائن" data-en="Modern Design">جدید ڈیزائن</b><span data-ur="خوبصورت اور منفرد" data-en="Beautiful & unique">خوبصورت اور منفرد</span></div>
-   <div class="float-card fc-two">◆ <b data-ur="ڈیجیٹل حل" data-en="Digital Solutions">ڈیجیٹل حل</b><span data-ur="آپ کے کام کے لیے" data-en="For your business">آپ کے کام کے لیے</span></div>
-  </div>
- </div>
+<div class="container hero-grid">
+<div>
+<span class="eyebrow">YOUR IDEAS • OUR CREATIVITY</span>
+<h1>آپ کے خوابوں کو دیں ایک <span>ڈیجیٹل</span> پہچان</h1>
+<p>ہم آپ کے کاروبار اور آئیڈیاز کے لیے جدید، خوبصورت اور موبائل فرینڈلی ویب سائٹس تیار کرنے میں مدد کرتے ہیں۔ اپنے پسندیدہ ڈیزائن کا انتخاب کریں۔</p>
+<div class="actions">
+<a href="#demos" class="btn">ڈیمو ویب سائٹس دیکھیں →</a>
+<a href="#contact" class="btn outline">رابطہ کریں</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="circle"><b>SWS</b></div>
+<div class="float f1"><strong>Premium Design</strong>جدید ڈیزائن</div>
+<div class="float f2"><strong>Mobile Friendly</strong>ہر اسکرین کے لیے</div>
+</div>
+</div>
 </section>
 
-<div class="trust-strip">
- <div class="container trust-inner">
-  <div class="trust-item"><strong>Creative</strong><span data-ur="تخلیقی سوچ" data-en="Creative thinking">تخلیقی سوچ</span></div>
-  <div class="trust-item"><strong>Responsive</strong><span data-ur="ہر اسکرین کے لیے" data-en="For every screen">ہر اسکرین کے لیے</span></div>
-  <div class="trust-item"><strong>Dedicated</strong><span data-ur="کام پر مکمل توجہ" data-en="Focused on your project">کام پر مکمل توجہ</span></div>
- </div>
-</div>
+<div class="trust"><div class="container trustgrid">
+<div><strong>Creative</strong><span>تخلیقی سوچ</span></div>
+<div><strong>Responsive</strong><span>موبائل فرینڈلی</span></div>
+<div><strong>Dedicated</strong><span>آپ کے پروجیکٹ پر توجہ</span></div>
+</div></div>
 
 <section class="section" id="services">
- <div class="container">
-  <div class="section-heading reveal">
-   <span class="eyebrow" data-ur="ہماری مہارت" data-en="WHAT WE DO">ہماری مہارت</span>
-   <h2 data-ur="آپ کے لیے بہترین <span class='gold'>ڈیجیٹل سروسز</span>" data-en="Powerful <span class='gold'>Digital Services</span> for You">آپ کے لیے بہترین <span class="gold">ڈیجیٹل سروسز</span></h2>
-   <p data-ur="اپنے کام کو آن لائن دنیا میں بہتر انداز سے پیش کریں۔" data-en="Present your work to the online world with confidence.">اپنے کام کو آن لائن دنیا میں بہتر انداز سے پیش کریں۔</p>
-  </div>
-  <div class="services-grid">
-   <article class="service-card reveal"><div class="service-icon">⌘</div><h3 data-ur="ویب سائٹ ڈیزائن" data-en="Website Design">ویب سائٹ ڈیزائن</h3><p data-ur="موبائل فرینڈلی، خوبصورت اور جدید ویب سائٹس جو آپ کے برانڈ کو نمایاں کریں۔" data-en="Modern, mobile-friendly websites that help your brand stand out.">موبائل فرینڈلی، خوبصورت اور جدید ویب سائٹس جو آپ کے برانڈ کو نمایاں کریں۔</p></article>
-   <article class="service-card reveal"><div class="service-icon">✧</div><h3 data-ur="گرافک ڈیزائن" data-en="Graphic Design">گرافک ڈیزائن</h3><p data-ur="لوگو، بینرز اور سوشل میڈیا کے لیے تخلیقی ڈیزائن۔" data-en="Creative logos, banners and social media designs.">لوگو، بینرز اور سوشل میڈیا کے لیے تخلیقی ڈیزائن۔</p></article>
-   <article class="service-card reveal"><div class="service-icon">▶</div><h3 data-ur="ویڈیو ایڈیٹنگ" data-en="Video Editing">ویڈیو ایڈیٹنگ</h3><p data-ur="آپ کی ویڈیوز کو دلچسپ اور پروفیشنل انداز دینے کے لیے ایڈیٹنگ۔" data-en="Editing that gives your videos a polished and engaging look.">آپ کی ویڈیوز کو دلچسپ اور پروفیشنل انداز دینے کے لیے ایڈیٹنگ۔</p></article>
-   <article class="service-card reveal"><div class="service-icon">▣</div><h3 data-ur="سوشل میڈیا ڈیزائن" data-en="Social Media Design">سوشل میڈیا ڈیزائن</h3><p data-ur="سوشل میڈیا پوسٹس اور برانڈنگ کے لیے دلکش ویژولز۔" data-en="Eye-catching visuals for social media posts and branding.">سوشل میڈیا پوسٹس اور برانڈنگ کے لیے دلکش ویژولز۔</p></article>
-   <article class="service-card reveal"><div class="service-icon">✎</div><h3 data-ur="ویب سائٹ اپڈیٹس" data-en="Website Updates">ویب سائٹ اپڈیٹس</h3><p data-ur="موجودہ ویب سائٹ میں مواد، ڈیزائن اور ضروری تبدیلیوں میں مدد۔" data-en="Help with content, design and improvements to existing websites.">موجودہ ویب سائٹ میں مواد، ڈیزائن اور ضروری تبدیلیوں میں مدد۔</p></article>
-   <article class="service-card reveal"><div class="service-icon">✦</div><h3 data-ur="کسٹم ڈیجیٹل کام" data-en="Custom Digital Work">کسٹم ڈیجیٹل کام</h3><p data-ur="آپ کی ضرورت کے مطابق منفرد تخلیقی اور ڈیجیٹل حل۔" data-en="Custom creative and digital solutions based on your needs.">آپ کی ضرورت کے مطابق منفرد تخلیقی اور ڈیجیٹل حل۔</p></article>
-  </div>
- </div>
+<div class="container">
+<div class="heading"><h2>ہماری <span class="gold">ڈیجیٹل سروسز</span></h2><p>آپ کے کاروبار کو آن لائن دنیا میں نمایاں بنائیں۔</p></div>
+<div class="services">
+<article class="service"><div class="service-icon">⌘</div><h3>Website Design</h3><p>آپ کے کاروبار کے لیے جدید اور موبائل فرینڈلی ویب سائٹس۔</p></article>
+<article class="service"><div class="service-icon">✧</div><h3>Graphic Design</h3><p>لوگو، بینرز اور سوشل میڈیا کے لیے تخلیقی ڈیزائن۔</p></article>
+<article class="service"><div class="service-icon">▶</div><h3>Video Editing</h3><p>آپ کی ویڈیوز کے لیے خوبصورت اور پروفیشنل ایڈیٹنگ۔</p></article>
+</div>
+</div>
+</section>
+
+<section class="section" id="demos">
+<div class="container">
+<div class="heading"><span class="eyebrow">OUR PORTFOLIO</span><h2>اپنی پسند کی <span class="gold">ڈیمو ویب سائٹ</span> منتخب کریں</h2><p>پہلے مکمل ڈیمو دیکھیں، پسند آئے تو آرڈر کریں۔</p></div>
+<div class="demos" id="demoCards"></div>
+</div>
 </section>
 
 <section class="section about" id="about">
- <div class="container about-grid">
-  <div class="about-visual reveal"><strong>SAAD<br>WEB</strong><span>CREATIVE DIGITAL STUDIO</span></div>
-  <div class="about-copy reveal">
-   <span class="eyebrow" data-ur="ہمارا تعارف" data-en="WHO WE ARE">ہمارا تعارف</span>
-   <h2 data-ur="صرف ویب سائٹ نہیں، ایک <span class='gold'>بہتر آن لائن شناخت</span>" data-en="More Than a Website — A <span class='gold'>Digital Identity</span>">صرف ویب سائٹ نہیں، ایک <span class="gold">بہتر آن لائن شناخت</span></h2>
-   <p data-ur="Saad Web Store کا مقصد آپ کے آئیڈیاز کو ایک خوبصورت اور مؤثر ڈیجیٹل شکل دینا ہے۔ ہم سادگی، تخلیقی سوچ اور صارف کے اچھے تجربے کو اہمیت دیتے ہیں۔" data-en="Saad Web Store aims to give your ideas a beautiful and effective digital presence. We value simplicity, creativity and a great user experience.">Saad Web Store کا مقصد آپ کے آئیڈیاز کو ایک خوبصورت اور مؤثر ڈیجیٹل شکل دینا ہے۔ ہم سادگی، تخلیقی سوچ اور صارف کے اچھے تجربے کو اہمیت دیتے ہیں۔</p>
-   <div class="about-points">
-    <div class="about-point" data-ur="موبائل فرینڈلی ڈیزائن" data-en="Mobile-friendly design">موبائل فرینڈلی ڈیزائن</div>
-    <div class="about-point" data-ur="جدید اور صاف ستھرا انداز" data-en="Clean modern style">جدید اور صاف ستھرا انداز</div>
-    <div class="about-point" data-ur="آپ کی ضرورت کے مطابق کام" data-en="Work built around your needs">آپ کی ضرورت کے مطابق کام</div>
-    <div class="about-point" data-ur="آسان رابطہ اور رہنمائی" data-en="Easy contact and guidance">آسان رابطہ اور رہنمائی</div>
-   </div>
-   <br><a href="#contact" class="btn" data-ur="ہم سے رابطہ کریں" data-en="Contact Us">ہم سے رابطہ کریں</a>
-  </div>
- </div>
-</section>
-
-<section class="section" id="portfolio">
- <div class="container">
-  <div class="section-heading reveal">
-   <span class="eyebrow" data-ur="تخلیقی کام" data-en="OUR CREATIVE SPACE">تخلیقی کام</span>
-   <h2 data-ur="ہمارا <span class='gold'>پورٹ فولیو</span>" data-en="Our <span class='gold'>Portfolio</span>">ہمارا <span class="gold">پورٹ فولیو</span></h2>
-   <p data-ur="یہ نمونہ ڈیزائن کیٹیگریز ہیں؛ اصل پروجیکٹس شامل ہونے پر یہاں دکھائے جا سکتے ہیں۔" data-en="These are sample design categories. Your real projects can be showcased here.">یہ نمونہ ڈیزائن کیٹیگریز ہیں؛ اصل پروجیکٹس شامل ہونے پر یہاں دکھائے جا سکتے ہیں۔</p>
-  </div>
-  <div class="portfolio-grid">
-   <article class="portfolio-card reveal"><div class="portfolio-art">⌘</div><div class="portfolio-info"><h3 data-ur="بزنس ویب سائٹ" data-en="Business Website">بزنس ویب سائٹ</h3><p data-ur="جدید ویب سائٹ ڈیزائن کا نمونہ" data-en="A sample modern website concept">جدید ویب سائٹ ڈیزائن کا نمونہ</p></div></article>
-   <article class="portfolio-card reveal"><div class="portfolio-art">✧</div><div class="portfolio-info"><h3 data-ur="برانڈنگ ڈیزائن" data-en="Branding Design">برانڈنگ ڈیزائن</h3><p data-ur="برانڈ اور سوشل میڈیا ڈیزائن کا نمونہ" data-en="A sample brand and social design concept">برانڈ اور سوشل میڈیا ڈیزائن کا نمونہ</p></div></article>
-   <article class="portfolio-card reveal"><div class="portfolio-art">▶</div><div class="portfolio-info"><h3 data-ur="ویڈیو کریئیٹو" data-en="Video Creative">ویڈیو کریئیٹو</h3><p data-ur="ویڈیو اور ڈیجیٹل مواد کا نمونہ" data-en="A sample video and digital content concept">ویڈیو اور ڈیجیٹل مواد کا نمونہ</p></div></article>
-  </div>
- </div>
+<div class="container about-grid">
+<div class="about-art">SWS</div>
+<div><span class="eyebrow">ABOUT US</span><h2>آپ کے آئیڈیاز، ہماری تخلیق</h2><p>Saad Web Store میں ہمارا مقصد آپ کے کاروبار اور تخلیقی آئیڈیاز کو ایک خوبصورت ڈیجیٹل شکل دینے میں مدد کرنا ہے۔</p>
+<div class="points"><span>جدید ڈیزائن</span><span>موبائل فرینڈلی</span><span>منفرد انداز</span><span>آسان رابطہ</span></div></div>
+</div>
 </section>
 
 <section class="section">
- <div class="container">
-  <div class="section-heading reveal">
-   <span class="eyebrow" data-ur="کام کرنے کا طریقہ" data-en="HOW IT WORKS">کام کرنے کا طریقہ</span>
-   <h2 data-ur="آئیڈیا سے تکمیل تک <span class='gold'>چار آسان مراحل</span>" data-en="From Idea to Delivery in <span class='gold'>Four Simple Steps</span>">آئیڈیا سے تکمیل تک <span class="gold">چار آسان مراحل</span></h2>
-  </div>
-  <div class="process-grid">
-   <div class="process-card reveal"><div class="process-num">01</div><h3 data-ur="رابطہ کریں" data-en="Get in Touch">رابطہ کریں</h3><p data-ur="اپنی ضرورت بتائیں۔" data-en="Tell us what you need.">اپنی ضرورت بتائیں۔</p></div>
-   <div class="process-card reveal"><div class="process-num">02</div><h3 data-ur="منصوبہ بنائیں" data-en="Plan">منصوبہ بنائیں</h3><p data-ur="کام کی تفصیل طے کریں۔" data-en="Discuss the project details.">کام کی تفصیل طے کریں۔</p></div>
-   <div class="process-card reveal"><div class="process-num">03</div><h3 data-ur="تخلیق کریں" data-en="Create">تخلیق کریں</h3><p data-ur="آپ کے پروجیکٹ پر کام کریں۔" data-en="Work on your project.">آپ کے پروجیکٹ پر کام کریں۔</p></div>
-   <div class="process-card reveal"><div class="process-num">04</div><h3 data-ur="حوالے کریں" data-en="Deliver">حوالے کریں</h3><p data-ur="تیار کام آپ کو دیں۔" data-en="Share the completed work.">تیار کام آپ کو دیں۔</p></div>
-  </div>
- </div>
+<div class="container">
+<div class="heading"><h2>کام کا آسان طریقہ</h2><p>آپ کا پسندیدہ ڈیزائن منتخب کرنے سے آرڈر تک۔</p></div>
+<div class="process">
+<div class="step"><b>01</b><h3>ڈیمو دیکھیں</h3><p>اپنی پسند کا ڈیزائن کھولیں۔</p></div>
+<div class="step"><b>02</b><h3>پسند کریں</h3><p>مکمل ویب سائٹ چیک کریں۔</p></div>
+<div class="step"><b>03</b><h3>آرڈر کریں</h3><p>آرڈر کے بٹن پر کلک کریں۔</p></div>
+<div class="step"><b>04</b><h3>رابطہ کریں</h3><p>WhatsApp پر بات کریں۔</p></div>
+</div>
+</div>
 </section>
 
 <section class="section contact" id="contact">
- <div class="container">
-  <div class="section-heading reveal">
-   <span class="eyebrow" data-ur="بات شروع کریں" data-en="LET'S TALK">بات شروع کریں</span>
-   <h2 data-ur="اپنا آئیڈیا <span class='gold'>ہمیں بتائیں</span>" data-en="Tell Us About Your <span class='gold'>Project</span>">اپنا آئیڈیا <span class="gold">ہمیں بتائیں</span></h2>
-   <p data-ur="فارم بھیجیں؛ آپ کا پیغام ہمارے ریکارڈ میں محفوظ ہوگا اور WhatsApp پر بھی کھلے گا۔" data-en="Submit the form. Your message will be saved and opened in WhatsApp too.">فارم بھیجیں؛ آپ کا پیغام ہمارے ریکارڈ میں محفوظ ہوگا اور WhatsApp پر بھی کھلے گا۔</p>
-  </div>
-  <div class="contact-grid">
-   <div class="contact-info reveal">
-    <h3 data-ur="آئیے مل کر کچھ اچھا بناتے ہیں۔" data-en="Let's build something great together.">آئیے مل کر کچھ اچھا بناتے ہیں۔</h3>
-    <p data-ur="اپنے پروجیکٹ، سوال یا مشورے کے بارے میں ہمیں پیغام بھیجیں۔" data-en="Send us a message about your project, question or idea.">اپنے پروجیکٹ، سوال یا مشورے کے بارے میں ہمیں پیغام بھیجیں۔</p>
-    <div class="contact-detail"><span>✉</span><span data-ur="فارم کے ذریعے پیغام بھیجیں" data-en="Send a message using the form">فارم کے ذریعے پیغام بھیجیں</span></div>
-    <div class="contact-detail"><span>◉</span><span>WhatsApp: +92 307 4958500</span></div>
-    <div class="contact-detail"><span>◷</span><span data-ur="جواب کے لیے کچھ وقت درکار ہو سکتا ہے۔" data-en="A response may take some time.">جواب کے لیے کچھ وقت درکار ہو سکتا ہے۔</span></div>
-   </div>
-
-   <form class="contact-form reveal" id="contactForm">
-    <h3 data-ur="پیغام بھیجیں" data-en="Send a Message">پیغام بھیجیں</h3>
-    <p data-ur="تمام ضروری خانے پُر کریں۔" data-en="Please complete the required fields.">تمام ضروری خانے پُر کریں۔</p>
-    <div class="form-grid">
-     <div class="field"><label for="customerName" data-ur="آپ کا نام *" data-en="Your Name *">آپ کا نام *</label><input id="customerName" name="name" required maxlength="80" autocomplete="name" placeholder="Your name"></div>
-     <div class="field"><label for="customerEmail" data-ur="ای میل *" data-en="Email *">ای میل *</label><input id="customerEmail" name="email" type="email" required maxlength="120" autocomplete="email" placeholder="name@example.com"></div>
-     <div class="field full"><label for="customerService" data-ur="سروس منتخب کریں *" data-en="Choose a Service *">سروس منتخب کریں *</label>
-      <select id="customerService" name="service" required>
-       <option value="">Select a service</option>
-       <option>Website Design</option><option>Graphic Design</option><option>Video Editing</option><option>Social Media Design</option><option>Website Updates</option><option>Other</option>
-      </select>
-     </div>
-     <div class="field full"><label for="customerDetails" data-ur="اپنا پیغام لکھیں *" data-en="Your Message *">اپنا پیغام لکھیں *</label><textarea id="customerDetails" name="details" required maxlength="1500" placeholder="Tell us about your project..."></textarea></div>
-    </div>
-    <button class="btn submit-btn" id="submitBtn" type="submit" data-ur="پیغام محفوظ کریں اور WhatsApp کھولیں →" data-en="Save Message & Open WhatsApp →">پیغام محفوظ کریں اور WhatsApp کھولیں →</button>
-    <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-    <div class="privacy-note" data-ur="آپ کی فراہم کردہ معلومات صرف آپ کے پیغام کا جواب دینے کے لیے استعمال ہوں گی۔" data-en="Your information is used only to respond to your message.">آپ کی فراہم کردہ معلومات صرف آپ کے پیغام کا جواب دینے کے لیے استعمال ہوں گی۔</div>
-   </form>
-  </div>
- </div>
+<div class="container">
+<div class="heading"><h2>آئیے آپ کا <span class="gold">پروجیکٹ</span> شروع کریں</h2><p>اپنی ضرورت بتائیں، ہم سے رابطہ کریں۔</p></div>
+<div class="contactbox">
+<label>آپ کا نام</label><input id="customerName" placeholder="اپنا نام لکھیں">
+<label>آپ کا پیغام</label><textarea id="customerMessage" rows="4" placeholder="آپ کو کس قسم کی ویب سائٹ چاہیے؟"></textarea>
+<button class="btn" onclick="contactWhatsApp()">WhatsApp پر پیغام بھیجیں</button>
+</div>
+</div>
 </section>
 </main>
 
-<footer>
- <div class="container">
-  <div class="footer-main">
-   <div><a class="brand" href="#home"><span class="brand-mark">S</span><span>Saad <span class="gold">Web Store</span></span></a><p data-ur="آپ کے آئیڈیاز کے لیے تخلیقی اور جدید ڈیجیٹل سلوشنز۔" data-en="Creative and modern digital solutions for your ideas.">آپ کے آئیڈیاز کے لیے تخلیقی اور جدید ڈیجیٹل سلوشنز۔</p></div>
-   <div class="footer-links">
-    <a href="#home" data-ur="ہوم" data-en="Home">ہوم</a>
-    <a href="#services" data-ur="سروسز" data-en="Services">سروسز</a>
-    <a href="#contact" data-ur="رابطہ" data-en="Contact">رابطہ</a>
-    <a href="#" id="adminOpen">Admin</a>
-   </div>
-  </div>
-  <div class="footer-bottom">© <span id="year"></span> Saad Web Store. All rights reserved.</div>
- </div>
-</footer>
-
-<a class="whatsapp-float" href="https://wa.me/923074958500" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
-
-<!-- Admin Login and Dashboard -->
-<div class="admin-modal" id="adminModal">
- <div class="admin-box">
-  <div class="admin-top"><h2>Saad Web Store Admin</h2><button class="close-btn" id="closeAdmin" type="button">✕ Close</button></div>
-  <form id="adminLoginForm">
-   <label for="adminEmail">Admin Email</label>
-   <input id="adminEmail" type="email" required autocomplete="username">
-   <label for="adminPassword">Password</label>
-   <input id="adminPassword" type="password" required autocomplete="current-password">
-   <button class="btn" type="submit">Secure Login</button>
-  </form>
-  <div class="admin-message" id="adminMessage" role="status"></div>
-  <div id="adminPanel">
-   <div class="admin-stats">
-    <div class="admin-stat">Total visits<strong id="visitCount">—</strong></div>
-    <div class="admin-stat">Messages<strong id="messageCount">—</strong></div>
-   </div>
-   <h3>Customer Messages</h3>
-   <div class="admin-tools"><button id="refreshDashboard" type="button">Refresh</button><button class="logout" id="logoutBtn" type="button">Logout</button></div>
-   <div id="messagesList" class="muted">Loading messages...</div>
-  </div>
- </div>
+<section id="demoPage">
+<div class="container">
+<div class="demo-nav">
+<strong class="gold">SAAD WEB STORE • LIVE DEMO</strong>
+<button class="btn outline" onclick="closeDemo()">← واپس جائیں</button>
 </div>
+<div class="demo-hero">
+<span class="eyebrow" id="demoLabel">LIVE WEBSITE PREVIEW</span>
+<h1 id="demoTitle"></h1>
+<p id="demoDescription"></p>
+<a class="btn" id="demoOrder" target="_blank">Order This Website</a>
+</div>
+<div class="demo-products" id="demoProducts"></div>
+<div class="demo-footer">یہ ایک نمونہ ویب سائٹ ہے۔ آپ کی ضرورت کے مطابق اسے تبدیل کیا جا سکتا ہے۔</div>
+</div>
+</section>
 
-<!-- Firebase SDK -->
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<footer><div class="container">
+<strong class="logo">SAAD <span>WEB STORE</span></strong>
+<p>Creative Digital Solutions • © <span id="year"></span> Saad Web Store</p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/923074958500" target="_blank" aria-label="WhatsApp">☏</a>
 
 <script>
-"use strict";
+const PHONE="923074958500";
 
-/* Firebase project configuration */
-const firebaseConfig = {
- apiKey: "AIzaSyDLVq6_nF4sjuprP4N8lk3U8MkxD-YZPYo",
- authDomain: "saad-web-store.firebaseapp.com",
- projectId: "saad-web-store",
- storageBucket: "saad-web-store.firebasestorage.app",
- messagingSenderId: "586567980565",
- appId: "1:586567980565:web:af4715e7f7a7f88658601c"
-};
+const demos=[
+{id:"business",icon:"🏢",name:"Business Website",ur:"بزنس ویب سائٹ",desc:"کاروباری اداروں کے لیے پروفیشنل ویب سائٹ۔",title:"Build Your Business Identity",description:"ایک جدید بزنس ویب سائٹ جو آپ کی کمپنی، سروسز اور رابطے کی معلومات خوبصورت انداز میں پیش کرے۔",items:["About Our Company","Our Services","Our Team"]},
+{id:"shop",icon:"🛍️",name:"Online Shopping Store",ur:"آن لائن شاپنگ اسٹور",desc:"پروڈکٹس اور آن لائن شاپنگ کے لیے۔",title:"Discover Your Next Favorite",description:"اپنی مصنوعات کو ایک خوبصورت آن لائن اسٹور میں پیش کریں۔",items:["Featured Products","New Arrivals","Special Collection"]},
+{id:"portfolio",icon:"🎨",name:"Personal Portfolio",ur:"ذاتی پورٹ فولیو",desc:"اپنی مہارت اور کام دنیا کو دکھائیں۔",title:"Creative Ideas. Real Results.",description:"اپنے کام، مہارت اور تجربے کو ایک پروفیشنل پورٹ فولیو میں دکھائیں۔",items:["My Projects","My Skills","My Experience"]},
+{id:"blog",icon:"📰",name:"Blog Website",ur:"بلاگ ویب سائٹ",desc:"معلومات، آرٹیکلز اور کہانیوں کے لیے۔",title:"Stories Worth Reading",description:"اپنے خیالات اور معلومات کو خوبصورت بلاگ میں شائع کریں۔",items:["Latest Articles","Popular Stories","Editor's Choice"]},
+{id:"education",icon:"🎓",name:"Education Website",ur:"تعلیمی ویب سائٹ",desc:"آن لائن تعلیم اور کورسز کے لیے۔",title:"Learn Something New Today",description:"تعلیمی کورسز، اسباق اور سیکھنے کے مواد کے لیے جدید پلیٹ فارم۔",items:["Online Courses","Expert Teachers","Learning Resources"]},
+{id:"restaurant",icon:"🍽️",name:"Restaurant Website",ur:"ریسٹورنٹ ویب سائٹ",desc:"مینو، کھانوں اور ریسٹورنٹ کے لیے۔",title:"A Taste You'll Remember",description:"اپنے ریسٹورنٹ کے کھانوں اور مینیو کو خوبصورت انداز میں دکھائیں۔",items:["Our Menu","Chef Specials","Contact & Location"]}
+];
 
-/* Authorized admin account UID */
-const ADMIN_UID = "LmLUNgTiaVSzvvJAyBJvsWTlQx63";
-const WHATSAPP_NUMBER = "923074958500";
-
-const $ = id => document.getElementById(id);
-let currentLanguage = localStorage.getItem("saadLanguage") || "ur";
-let firebaseReady = false;
-let auth = null;
-let db = null;
-
-try {
- if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
- auth = firebase.auth();
- db = firebase.firestore();
- firebaseReady = true;
-} catch (error) {
- console.error("Firebase initialization error:", error);
+function makeCards(){
+document.getElementById("demoCards").innerHTML=demos.map(d=>`
+<article class="demo">
+<div class="demo-art">${d.icon}</div>
+<div class="demo-info">
+<h3>${d.name}</h3><p>${d.desc}</p>
+<button class="btn" style="width:100%" onclick="openDemo('${d.id}')">View Live Demo →</button>
+</div></article>`).join("");
 }
 
-/* Language switch */
-function setLanguage(lang){
- currentLanguage = lang;
- localStorage.setItem("saadLanguage", lang);
- document.documentElement.lang = lang;
- document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
-
- document.querySelectorAll("[data-ur][data-en]").forEach(el => {
-  el.innerHTML = el.dataset[lang];
- });
-
- $("languageBtn").textContent = lang === "ur" ? "English" : "اردو";
- $("customerName").placeholder = lang === "ur" ? "اپنا نام لکھیں" : "Your name";
- $("customerEmail").placeholder = lang === "ur" ? "آپ کی ای میل" : "Your email";
- $("customerDetails").placeholder = lang === "ur" ? "اپنا پیغام یہاں لکھیں..." : "Write your message here...";
-}
-$("languageBtn").addEventListener("click", () => {
- setLanguage(currentLanguage === "ur" ? "en" : "ur");
-});
-setLanguage(currentLanguage);
-
-/* Mobile menu */
-$("menuToggle").addEventListener("click", () => {
- $("navLinks").classList.toggle("open");
-});
-document.querySelectorAll("#navLinks a").forEach(link => {
- link.addEventListener("click", () => $("navLinks").classList.remove("open"));
-});
-
-/* Header hides when scrolling down and returns when scrolling up */
-let lastScrollY = window.scrollY;
-window.addEventListener("scroll", () => {
- const currentY = window.scrollY;
- if (currentY > lastScrollY + 5 && currentY > 120) {
-  $("mainHeader").classList.add("hide");
- } else if (currentY < lastScrollY - 5 || currentY < 60) {
-  $("mainHeader").classList.remove("hide");
- }
- lastScrollY = currentY;
-}, {passive:true});
-
-/* Reveal animations */
-if ("IntersectionObserver" in window) {
- const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-   if (entry.isIntersecting) {
-    entry.target.classList.add("visible");
-    observer.unobserve(entry.target);
-   }
-  });
- }, {threshold:.12});
- document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
-} else {
- document.querySelectorAll(".reveal").forEach(el => el.classList.add("visible"));
+function openDemo(id){
+const d=demos.find(x=>x.id===id);
+if(!d)return;
+document.getElementById("mainPage").style.display="none";
+document.getElementById("demoPage").style.display="block";
+document.getElementById("demoTitle").textContent=d.title;
+document.getElementById("demoDescription").textContent=d.description;
+document.getElementById("demoLabel").textContent=d.name+" • LIVE PREVIEW";
+document.getElementById("demoProducts").innerHTML=d.items.map((x,i)=>`
+<div class="product"><div>${["✦","◆","★"][i]}</div><h3>${x}</h3><p>Discover more about our ${d.name.toLowerCase()}.</p></div>`).join("");
+const message=encodeURIComponent("السلام علیکم! مجھے "+d.name+" کا ڈیمو پسند آیا ہے۔ میں اس قسم کی ویب سائٹ بنوانا چاہتا ہوں۔ براہ کرم تفصیلات بتائیں۔");
+document.getElementById("demoOrder").href="https://wa.me/"+PHONE+"?text="+message;
+history.pushState({demo:id},"","?demo="+id);
+window.scrollTo(0,0);
+if(typeof gtag==="function")gtag("event","view_demo",{demo_name:d.name});
 }
 
-/* Footer year */
-$("year").textContent = new Date().getFullYear();
-
-/* Visit tracking: once per browser session */
-async function recordVisit(){
- if (!firebaseReady || sessionStorage.getItem("saadVisitRecorded")) return;
- try {
-  await db.collection("visits").add({
-   createdAt: firebase.firestore.FieldValue.serverTimestamp()
-  });
-  sessionStorage.setItem("saadVisitRecorded","yes");
- } catch(error) {
-  console.warn("Visit could not be recorded:",error.message);
- }
-}
-recordVisit();
-
-/* Contact form: save to Firestore, then open WhatsApp */
-$("contactForm").addEventListener("submit", async event => {
- event.preventDefault();
-
- if (!firebaseReady) {
-  $("formStatus").textContent = "The message service is temporarily unavailable. Please use the WhatsApp button.";
-  return;
- }
-
- const name = $("customerName").value.trim();
- const email = $("customerEmail").value.trim();
- const service = $("customerService").value;
- const details = $("customerDetails").value.trim();
-
- if (!name || !email || !service || !details) {
-  $("formStatus").textContent = "Please complete all required fields.";
-  return;
- }
-
- const button = $("submitBtn");
- button.disabled = true;
- button.style.opacity = ".6";
- $("formStatus").textContent = "Saving your message...";
-
- const whatsappText =
-  "Hello Saad Web Store!%0A" +
-  "Name: " + encodeURIComponent(name) + "%0A" +
-  "Email: " + encodeURIComponent(email) + "%0A" +
-  "Service: " + encodeURIComponent(service) + "%0A" +
-  "Message: " + encodeURIComponent(details);
-
- const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + whatsappText;
-
- try {
-  await db.collection("orders").add({
-   name:name,
-   email:email,
-   service:service,
-   details:details,
-   createdAt:firebase.firestore.FieldValue.serverTimestamp()
-  });
-
-  $("formStatus").textContent = "Message saved successfully. Opening WhatsApp...";
-  $("contactForm").reset();
-
-  /* Same-tab navigation avoids most mobile popup blockers.
-     Customer must press Send inside WhatsApp. */
-  window.location.href = whatsappURL;
-
- } catch(error) {
-  console.error("Message save failed:",error);
-  $("formStatus").innerHTML =
-   "Message could not be saved. You can still send it on " +
-   '<a href="' + whatsappURL + '" target="_blank" rel="noopener">WhatsApp</a>. ' +
-   "Please check the internet connection or Firebase Rules.";
- } finally {
-  button.disabled = false;
-  button.style.opacity = "1";
- }
-});
-
-/* Admin modal */
-$("adminOpen").addEventListener("click", event => {
- event.preventDefault();
- $("adminModal").style.display = "block";
-});
-$("closeAdmin").addEventListener("click", () => {
- $("adminModal").style.display = "none";
-});
-$("adminModal").addEventListener("click", event => {
- if (event.target === $("adminModal")) $("adminModal").style.display = "none";
-});
-
-/* Admin sign-in */
-$("adminLoginForm").addEventListener("submit", async event => {
- event.preventDefault();
- if (!firebaseReady) {
-  $("adminMessage").textContent = "Firebase is not available.";
-  return;
- }
-
- $("adminMessage").textContent = "Checking account...";
- try {
-  const result = await auth.signInWithEmailAndPassword(
-   $("adminEmail").value.trim(),
-   $("adminPassword").value
-  );
-
-  if (result.user.uid !== ADMIN_UID) {
-   await auth.signOut();
-   $("adminMessage").textContent = "This account is not authorized.";
-   return;
-  }
-
-  $("adminMessage").textContent = "Secure login successful.";
-  $("adminLoginForm").style.display = "none";
-  $("adminPanel").style.display = "block";
-  await loadDashboard();
-
- } catch(error) {
-  console.error(error);
-  $("adminMessage").textContent = "Login error: " + error.message;
- }
-});
-
-/* Dashboard data */
-async function loadDashboard(){
- if (!auth.currentUser || auth.currentUser.uid !== ADMIN_UID) return;
-
- $("messagesList").textContent = "Loading messages...";
- try {
-  const [visitsSnapshot, ordersSnapshot] = await Promise.all([
-   db.collection("visits").get(),
-   db.collection("orders").orderBy("createdAt","desc").limit(50).get()
-  ]);
-
-  $("visitCount").textContent = visitsSnapshot.size;
-  $("messageCount").textContent = ordersSnapshot.size;
-  const list = $("messagesList");
-  list.innerHTML = "";
-
-  if (ordersSnapshot.empty) {
-   list.textContent = "No customer messages yet.";
-   return;
-  }
-
-  ordersSnapshot.forEach(doc => {
-   const data = doc.data();
-   const card = document.createElement("div");
-   card.className = "order-entry";
-
-   const title = document.createElement("h4");
-   title.textContent = data.name || "Customer";
-
-   const email = document.createElement("p");
-   email.textContent = "Email: " + (data.email || "");
-
-   const service = document.createElement("p");
-   service.textContent = "Service: " + (data.service || "");
-
-   const message = document.createElement("p");
-   message.textContent = "Message: " + (data.details || "");
-
-   card.append(title,email,service,message);
-   list.appendChild(card);
-  });
-
- } catch(error) {
-  console.error("Dashboard error:",error);
-  $("messagesList").textContent =
-   "Could not load messages. Please check that the Firestore Rules from the setup instructions are published.";
- }
+function closeDemo(){
+document.getElementById("demoPage").style.display="none";
+document.getElementById("mainPage").style.display="block";
+history.pushState({},"",location.pathname);
+document.getElementById("demos").scrollIntoView();
 }
 
-$("refreshDashboard").addEventListener("click", loadDashboard);
+function contactWhatsApp(){
+const n=document.getElementById("customerName").value.trim();
+const m=document.getElementById("customerMessage").value.trim();
+if(!n||!m){alert("براہ کرم اپنا نام اور پیغام لکھیں۔");return;}
+const text=encodeURIComponent("السلام علیکم! میرا نام "+n+" ہے۔\n"+m);
+window.open("https://wa.me/"+PHONE+"?text="+text,"_blank");
+}
 
-/* Admin logout */
-$("logoutBtn").addEventListener("click", async () => {
- try { await auth.signOut(); } catch(error) { console.error(error); }
- $("adminPanel").style.display = "none";
- $("adminLoginForm").style.display = "block";
- $("adminLoginForm").reset();
- $("adminMessage").textContent = "You have logged out.";
+function toggleLang(){
+const english=document.documentElement.lang==="ur";
+document.documentElement.lang=english?"en":"ur";
+document.documentElement.dir=english?"ltr":"rtl";
+document.querySelector(".hero h1").innerHTML=english?'Give Your Dreams a <span>Digital</span> Identity':'آپ کے خوابوں کو دیں ایک <span>ڈیجیٹل</span> پہچان';
+document.querySelector(".hero p").textContent=english?"We create modern, beautiful and mobile-friendly websites for your business and ideas.":"ہم آپ کے کاروبار اور آئیڈیاز کے لیے جدید، خوبصورت اور موبائل فرینڈلی ویب سائٹس تیار کرنے میں مدد کرتے ہیں۔";
+document.getElementById("lang").textContent=english?"اردو":"English";
+}
+
+window.addEventListener("popstate",()=>{
+const id=new URLSearchParams(location.search).get("demo");
+if(id)openDemoFromHistory(id);
+else{
+document.getElementById("demoPage").style.display="none";
+document.getElementById("mainPage").style.display="block";
+}
 });
+
+function openDemoFromHistory(id){
+const d=demos.find(x=>x.id===id);
+if(!d)return;
+document.getElementById("mainPage").style.display="none";
+document.getElementById("demoPage").style.display="block";
+document.getElementById("demoTitle").textContent=d.title;
+document.getElementById("demoDescription").textContent=d.description;
+document.getElementById("demoLabel").textContent=d.name+" • LIVE PREVIEW";
+document.getElementById("demoProducts").innerHTML=d.items.map((x,i)=>`<div class="product"><div>${["✦","◆","★"][i]}</div><h3>${x}</h3><p>Explore our ${d.name.toLowerCase()}.</p></div>`).join("");
+const msg=encodeURIComponent("السلام علیکم! مجھے "+d.name+" کا ڈیمو پسند آیا ہے۔");
+document.getElementById("demoOrder").href="https://wa.me/"+PHONE+"?text="+msg;
+}
+
+document.getElementById("year").textContent=new Date().getFullYear();
+makeCards();
+const initialDemo=new URLSearchParams(location.search).get("demo");
+if(initialDemo)openDemoFromHistory(initialDemo);
 </script>
 </body>
 </html>
